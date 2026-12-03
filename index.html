@@ -49,6 +49,10 @@
     "url": "https://symbiontgames.ca/",
     "logo": "https://symbiontgames.ca/assets/brand/android-chrome-512.png",
     "email": "contato@symbiontgames.ca",
+    "sameAs": [
+      "https://www.youtube.com/@symbiontstudio",
+      "https://www.instagram.com/symbiontgames/"
+    ],
     "description": "One human. Many intelligences. One vision. An independent game studio where human imagination and artificial intelligence come together to create unique gaming experiences."
   }
   </script>
@@ -58,12 +62,10 @@
     SITE CONFIG — search these keys when filling placeholders.
 
     YOUTUBE_URL
-      where: a[data-placeholder="YOUTUBE_URL"]
-      now:   href="#"
+      https://www.youtube.com/@symbiontstudio
 
     INSTAGRAM_URL
-      where: a[data-placeholder="INSTAGRAM_URL"]
-      now:   href="#"
+      https://www.instagram.com/symbiontgames/
 
     STEAM_FIGHT_AND_RISE
       where: #fight-and-rise button.button--wait
@@ -240,17 +242,14 @@
         <nav aria-label="Social media">
           <ul class="socials">
             <li>
-              <!-- TODO: YOUTUBE_URL — replace href="#" with the channel URL, then remove the "(soon)" text. -->
-              <a href="#" data-placeholder="YOUTUBE_URL">YouTube<span class="soon">(soon)</span></a>
+              <a href="https://www.youtube.com/@symbiontstudio" target="_blank" rel="noopener noreferrer">YouTube</a>
             </li>
             <li>
-              <!-- TODO: INSTAGRAM_URL — replace href="#" with the profile URL, then remove the "(soon)" text. -->
-              <a href="#" data-placeholder="INSTAGRAM_URL">Instagram<span class="soon">(soon)</span></a>
+              <a href="https://www.instagram.com/symbiontgames/" target="_blank" rel="noopener noreferrer">Instagram</a>
             </li>
           </ul>
         </nav>
       </div>
-      <p class="note">YouTube and Instagram are not linked yet. Email is the way in for now.</p>
       <p class="legal">© 2026 Symbiont Games</p>
     </div>
   </footer>
@@ -266,15 +265,6 @@
   </div>
 
   <script>
-    /* TODO: Delete the placeholder part of this script after YOUTUBE_URL and
-       INSTAGRAM_URL are real http(s) links. It only stops "#" links from
-       jumping to the top of the page. */
-    document.querySelectorAll("a[data-placeholder]").forEach(function (link) {
-      link.addEventListener("click", function (event) {
-        if (link.getAttribute("href") === "#") event.preventDefault();
-      });
-    });
-
     (function () {
       var dialog = document.getElementById("lightbox");
       var frame = dialog.querySelector(".lightbox__dialog");

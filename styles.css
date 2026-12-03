@@ -654,16 +654,6 @@ a {
   text-decoration-color: var(--teal-dark);
 }
 
-.soon {
-  margin-left: 0.35em;
-  font-weight: 400;
-}
-
-.note {
-  max-width: 36rem;
-  margin-top: 0.8rem;
-}
-
 .legal {
   margin-top: 1rem;
 }

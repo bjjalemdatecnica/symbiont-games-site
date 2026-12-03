@@ -45,18 +45,17 @@ Clicking an image opens the lightbox. Fight & Rise shots use pixelated image ren
 
 ## Fill in before launch
 
-Search `index.html` for these keys. Social links are the `href="#"` values on the footer anchors.
+Social profiles are already linked:
+
+- YouTube: https://www.youtube.com/@symbiontstudio
+- Instagram: https://www.instagram.com/symbiontgames/
+
+There is no X or TikTok link. Steam pages are still placeholders. Search `index.html` for these keys:
 
 | Key | What to replace |
 | --- | --- |
-| `YOUTUBE_URL` | Footer YouTube `href="#"`. Then remove the “(soon)” text. |
-| `INSTAGRAM_URL` | Footer Instagram `href="#"`. Then remove the “(soon)” text. |
 | `STEAM_FIGHT_AND_RISE` | Disabled button on Fight & Rise! |
 | `STEAM_SKIDSTEER` | Disabled button on Skidsteer: Every Last Flake |
-
-There is no X or TikTok link. When a social URL is a real `https` link, you can add `target="_blank"` and `rel="noopener noreferrer"`. After both social links are real, delete the small script at the bottom of `index.html`. It only stops the placeholder `#` links from jumping to the top.
-
-Add the same profile URLs to the `sameAs` list in the JSON-LD block when they exist.
 
 ## Preview locally
 
