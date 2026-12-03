@@ -38,7 +38,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -96,13 +96,17 @@
 
   <main id="main">
     <section class="hero section" id="top" aria-labelledby="studio-title">
+      <div class="hero__motifs" aria-hidden="true">
+        <img class="motif motif--back" src="assets/brand/simbolo_512.svg" width="512" height="512" alt="">
+        <img class="motif motif--front" src="assets/brand/simbolo_512.svg" width="512" height="512" alt="">
+      </div>
       <div class="wrap hero__grid">
         <div class="hero__copy">
           <p class="eyebrow">Independent game studio</p>
           <h1 id="studio-title">Symbiont Games</h1>
           <p class="hero__vision">One human. Many intelligences. One vision.</p>
           <p class="hero__lead">An independent game studio where human imagination and artificial intelligence come together to create unique gaming experiences.</p>
-          <hr class="hero__rule">
+          <p class="rings" aria-hidden="true"><span></span></p>
           <div class="actions">
             <a class="button button--fill" href="#games">Explore our games</a>
             <a class="button button--ghost" href="#about">Our story</a>
@@ -112,13 +116,16 @@
       </div>
     </section>
 
-    <section class="section" id="games" aria-labelledby="games-title">
-      <div class="wrap">
+    <section class="games" id="games" aria-labelledby="games-title">
+      <div class="wrap games__intro">
         <h2 id="games-title">Our Games</h2>
         <p class="lede">Two games. Both made in Godot. Both coming to Steam.</p>
-        <div class="cards">
-          <article class="card" id="fight-and-rise">
-            <div class="shots">
+      </div>
+
+      <article class="stage stage--fight" id="fight-and-rise">
+        <div class="wrap stage__layout">
+          <div class="stage__media">
+            <div class="stage__frame">
               <button type="button" class="shots__open" data-gallery="fight" data-index="0" data-pixel="true">
                 <img src="assets/games/fightrise-fight.webp" width="1600" height="811" alt="Pixel-art MMA match in a cage during Fight &amp; Rise!, with a fighter on the ground and a referee beside the fence." loading="lazy" decoding="async">
               </button>
@@ -130,25 +137,33 @@
                 </li>
               </ul>
             </div>
-            <div class="card__body">
-              <h3>Fight &amp; Rise!</h3>
-              <p class="meta">Godot · Pixel-art MMA management · Inspired by Punch Club</p>
-              <p>In 1947 an alien ship crashes in North America and scatters five fragments, one of them in Canada. You play a fighter who loses his first MMA fight and gets recruited by an alien who learned English from old movies left in an abandoned theater.</p>
-              <p>Train and fight across five cities. Each city has a quest to recover a piece of the ship. Expect 80s movie references and dry humor.</p>
-              <div class="card__foot">
-                <p class="badge">In development · Coming to Steam (Early Access)</p>
-                <!--
-                  TODO: STEAM_FIGHT_AND_RISE
-                  When the Steam page is live, replace this button with:
-                  <a class="button" href="https://store.steampowered.com/app/APP_ID">Wishlist on Steam</a>
-                -->
-                <button type="button" class="button button--wait" disabled>Wishlist on Steam (coming soon)</button>
-              </div>
+          </div>
+          <div class="stage__copy">
+            <h3>Fight &amp; Rise!</h3>
+            <p class="meta">Godot · Pixel-art MMA management · Inspired by Punch Club</p>
+            <p>In 1947 an alien ship crashes in North America and scatters five fragments, one of them in Canada. You play a fighter who loses his first MMA fight and gets recruited by an alien who learned English from old movies left in an abandoned theater.</p>
+            <p>Train and fight across five cities. Each city has a quest to recover a piece of the ship. Expect 80s movie references and dry humor.</p>
+            <div class="card__foot">
+              <p class="badge">In development · Coming to Steam (Early Access)</p>
+              <!--
+                TODO: STEAM_FIGHT_AND_RISE
+                When the Steam page is live, replace this button with:
+                <a class="button" href="https://store.steampowered.com/app/APP_ID">Wishlist on Steam</a>
+              -->
+              <button type="button" class="button button--wait" disabled>Wishlist on Steam (coming soon)</button>
             </div>
-          </article>
+          </div>
+        </div>
+      </article>
 
-          <article class="card" id="skidsteer">
-            <div class="shots">
+      <article class="stage stage--snow" id="skidsteer">
+        <div class="snow" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="wrap stage__layout">
+          <div class="stage__media">
+            <div class="stage__frame">
               <button type="button" class="shots__open" data-gallery="skidsteer" data-index="0">
                 <img src="assets/games/skidsteer-menu.webp" width="1600" height="821" alt="Main menu of Skidsteer: Every Last Flake, a low-poly snow yard with the game logo and a yellow skid steer." loading="lazy" decoding="async">
               </button>
@@ -160,33 +175,34 @@
                 </li>
               </ul>
             </div>
-            <div class="card__body">
-              <h3>Skidsteer: Every Last Flake</h3>
-              <p class="meta">Godot 4 · 3D · Fixed 3/4 camera</p>
-              <p>A relaxing, careful snow-removal sim. Pilot a skid steer, clear snow without damaging property, and grow a small winter business at your own pace.</p>
-              <ul class="pillars">
-                <li>Hard but rewarding piloting</li>
-                <li>Satisfying clearing</li>
-                <li>Care over haste</li>
-                <li>Grow at your own pace</li>
-              </ul>
-              <div class="card__foot">
-                <p class="badge">In development · Coming to Steam on PC · Full controller support</p>
-                <!--
-                  TODO: STEAM_SKIDSTEER
-                  Game: Skidsteer: Every Last Flake
-                  When the Steam page is live, replace this button with:
-                  <a class="button" href="https://store.steampowered.com/app/APP_ID">Wishlist on Steam</a>
-                -->
-                <button type="button" class="button button--wait" disabled>Wishlist on Steam (coming soon)</button>
-              </div>
+          </div>
+          <div class="stage__copy">
+            <h3>Skidsteer: Every Last Flake</h3>
+            <p class="meta">Godot 4 · 3D · Fixed 3/4 camera</p>
+            <p>A relaxing, careful snow-removal sim. Pilot a skid steer, clear snow without damaging property, and grow a small winter business at your own pace.</p>
+            <ul class="pillars">
+              <li>Hard but rewarding piloting</li>
+              <li>Satisfying clearing</li>
+              <li>Care over haste</li>
+              <li>Grow at your own pace</li>
+            </ul>
+            <div class="card__foot">
+              <p class="badge">In development · Coming to Steam on PC · Full controller support</p>
+              <!--
+                TODO: STEAM_SKIDSTEER
+                Game: Skidsteer: Every Last Flake
+                When the Steam page is live, replace this button with:
+                <a class="button" href="https://store.steampowered.com/app/APP_ID">Wishlist on Steam</a>
+              -->
+              <button type="button" class="button button--wait" disabled>Wishlist on Steam (coming soon)</button>
             </div>
-          </article>
+          </div>
         </div>
-      </div>
+      </article>
     </section>
 
     <section class="section about" id="about" aria-labelledby="about-title">
+      <img class="about__mark" src="assets/brand/simbolo_512.svg" width="512" height="512" alt="" aria-hidden="true">
       <div class="wrap about__copy">
         <h2 id="about-title">The studio behind the games</h2>
         <p class="about__vision">One human. Many intelligences. One vision.</p>
@@ -199,6 +215,11 @@
       </div>
     </section>
 
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none" focusable="false">
+        <path fill="#f3eee3" d="M0 62c160 48 300-58 520-24s300 72 500 28 250-62 420-28v62H0Z"/>
+      </svg>
+    </div>
     <div class="band">
       <section class="section" id="contact" aria-labelledby="contact-title">
         <div class="wrap">

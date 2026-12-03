@@ -16,7 +16,7 @@ Brand colors, already set in `styles.css`:
 | Light sections | `#F3EEE3` background, `#111820` text |
 | Accent on light (rules and underlines) | `#2B8C83` |
 
-Type is [Inter](https://fonts.google.com/specimen/Inter) from Google Fonts: SemiBold (600) for headings, Regular (400) for body. Section headings use wide letter-spacing, in the spirit of the wordmark.
+Body type is [Inter](https://fonts.google.com/specimen/Inter) Regular and SemiBold. Headings use [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), also from Google Fonts. Brand colors stay navy `#111820`, cream `#E8E0CF`, and teal `#5FBDB4`.
 
 Do not redraw the logo. The official files are in `assets/brand/`:
 
