@@ -1,6 +1,6 @@
 # Symbiont Games
 
-Static website for [Symbiont Games](https://symbiontgamesstudio.com/), an independent one-person game studio. English, one page, no build step. GitHub Pages serves this repository from the `main` branch root.
+Static website for [Symbiont Games](https://symbiontgames.ca/), an independent one-person game studio. English, one page, no build step. GitHub Pages serves this repository from the `main` branch root.
 
 ## Edit the page
 
@@ -73,7 +73,7 @@ Open `http://127.0.0.1:8765/`.
 1. In the repository, go to **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
 3. Branch: `main`. Folder: `/ (root)`.
-4. Custom domain: `symbiontgamesstudio.com`. The `CNAME` file at the root already contains that hostname. `.nojekyll` is present so Pages serves the files as they are.
+4. Custom domain: `symbiontgames.ca`. The `CNAME` file at the root already contains that hostname. `.nojekyll` is present so Pages serves the files as they are.
 5. After the certificate is issued, turn on **Enforce HTTPS**.
 
 DNS at the registrar:

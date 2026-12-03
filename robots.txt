@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://symbiontgamesstudio.com/sitemap.xml
+Sitemap: https://symbiontgames.ca/sitemap.xml
