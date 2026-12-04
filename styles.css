@@ -132,7 +132,11 @@ footer .bank{color:var(--yel);transform:scaleY(-1)}
 @media (max-width:760px){.hero .txt,.plow,.fr,.studio{grid-template-columns:minmax(0,1fr)}.town{aspect-ratio:4/3;object-position:30% 70%}nav ul{margin-left:0;width:100%;justify-content:space-between}.hero p{font-size:17px}}
 @media (max-width:460px){.feats,.duo{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%;justify-content:center}nav .y{display:none}}
 
-/* Fight & Rise! pictures (pixel art: keep pixels sharp when scaled up) */
-.px{position:relative;padding-bottom:28px}
+/* Fight & Rise! pictures (pixel art: keep pixels sharp when scaled) */
 .px img{width:100%;border-radius:14px;image-rendering:pixelated;background:#1d1426}
-.px .inset{position:absolute;right:-10px;bottom:0;width:44%;border:4px solid var(--card);border-radius:12px;box-shadow:0 10px 24px -12px rgba(17,24,32,.6)}
+.thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:10px}
+.thumbs button{padding:0;border:3px solid transparent;border-radius:10px;background:none;cursor:pointer;min-height:44px;overflow:hidden}
+.thumbs button img{border-radius:6px;aspect-ratio:16/9;object-fit:cover}
+.thumbs button[aria-pressed=true]{border-color:var(--yel)}
+.thumbs button:hover{border-color:color-mix(in srgb,var(--yel) 55%,transparent)}
+@media (max-width:460px){.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}

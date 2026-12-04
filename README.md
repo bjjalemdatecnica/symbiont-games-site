@@ -37,7 +37,7 @@ SKIDSTEER pictures are WebP files in `assets/games/skidsteer/`:
 - `azul_antes.webp` / `azul_depois.webp`: the drag-to-plow before and after slider
 - `maple`, `amarela`, `pinheiro`, `predio`, `corredor`, `topo`, `patio`, `mapa`: the screenshot strip. Captions live in the `shots` list in the script at the end of `index.html`.
 
-Fight & Rise! uses `assets/games/fightrise-fight.webp` (main picture) and `assets/games/fightrise-fighter-stats.webp` (small inset). Both keep their pixels sharp when scaled up.
+Fight & Rise! pictures are in `assets/games/fightrise/` (1280x720, from the demo build). The big picture and its caption change when a thumbnail is clicked; the list and captions are the `fr` list in the script at the end of `index.html`. Pixels stay sharp when scaled.
 
 ## Fill in before launch
 

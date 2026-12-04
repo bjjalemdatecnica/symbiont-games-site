@@ -67,7 +67,7 @@
     STEAM_FIGHT_AND_RISE
       where: #fight-and-rise status pill. Add a Wishlist link when the Steam page exists.
 
-    Screenshots: assets/games/skidsteer/ and assets/games/fightrise-*.webp
+    Screenshots: assets/games/skidsteer/ and assets/games/fightrise/
   -->
 <a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -157,7 +157,7 @@
     </div>
 
     <div class="fr" id="fight-and-rise" aria-labelledby="fr-h">
-      <div class="px"><img src="assets/games/fightrise-fight.webp" width="1600" height="811" alt="Pixel-art MMA match in a cage in Fight &amp; Rise!, with a fighter on the ground and a referee beside the fence." loading="lazy" decoding="async"><img class="inset" src="assets/games/fightrise-fighter-stats.webp" width="1600" height="956" alt="Fighter status screen in Fight &amp; Rise!, with a portrait and training stats." loading="lazy" decoding="async"></div>
+      <div class="px"><img id="frMain" src="assets/games/fightrise/darius.webp" width="1280" height="720" alt="" decoding="async"><div class="thumbs" id="frThumbs" aria-label="Fight &amp; Rise! pictures"></div><p class="cap" id="frCap"></p></div>
       <div>
         <span class="status">Also in development · Steam Early Access</span>
         <h3 id="fr-h" style="font-size:clamp(28px,3.4vw,40px)">Fight &amp; Rise!</h3>
@@ -242,6 +242,20 @@
 
   const ba=document.getElementById('ba'),r=document.getElementById('plowRange');
   r.addEventListener('input',()=>ba.style.setProperty('--p',r.value+'%'));
+
+  const fr=[ /* captions are plain text: no double quotes */
+    ['darius','Eighty years later, the alien finally finds his fighter.'],
+    ['luta','Round 1 in the cage, with combos, clinches and takedowns.'],
+    ['disfarce','“I learned to blend in.” He did not.'],
+    ['vegas','Side hustles in Las Vegas: blackjack with an alien at the table.'],
+    ['neve','Winter jobs in Manitoba. Yes, there is a little snowplow.'],
+    ['rua','Albuquerque at night, between quests.']
+  ];
+  const frMain=document.getElementById('frMain'),frCap=document.getElementById('frCap'),frT=document.getElementById('frThumbs');
+  frT.innerHTML=fr.map(([f,c],i)=>`<button type="button" data-i="${i}" aria-label="${c}" aria-pressed="${i===0}"><img src="assets/games/fightrise/${f}.webp" alt="" width="1280" height="720" loading="lazy"></button>`).join('');
+  const frShow=i=>{const [f,c]=fr[i];frMain.src=`assets/games/fightrise/${f}.webp`;frMain.alt=`Fight & Rise! screenshot: ${c}`;frCap.textContent=c;frT.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
+  frT.addEventListener('click',e=>{const b=e.target.closest('button');if(b)frShow(+b.dataset.i)});
+  frShow(0);
 
   const sn=document.getElementById('snow');let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
   sn.innerHTML=Array.from({length:46},()=>`<i style="left:${(rnd()*100).toFixed(1)}%;--s:${(2+rnd()*5).toFixed(1)}px;--d:${(7+rnd()*9).toFixed(1)}s;--w:-${(rnd()*14).toFixed(1)}s;--x:${(rnd()*80-40).toFixed(0)}px"></i>`).join('');
