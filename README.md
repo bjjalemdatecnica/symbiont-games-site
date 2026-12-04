@@ -1,47 +1,43 @@
 # Symbiont Games
 
-Static website for [Symbiont Games](https://symbiontgames.ca/), an independent one-person game studio. English, one page, no build step. GitHub Pages serves this repository from the `main` branch root.
+Static website for [Symbiont Games](https://symbiontgames.ca/), a tiny independent game studio (one human and one AI). English, one page, no build step. GitHub Pages serves this repository from the `main` branch root.
 
 ## Edit the page
 
-Visible copy lives in `index.html`. Layout and color live in `styles.css`.
+Visible copy lives in `index.html`. Layout and color live in `styles.css`. A comment at the top of `styles.css` sums up the look: a snowy morning in the SKIDSTEER town, bright and friendly, not corporate.
 
-Brand colors, already set in `styles.css`:
+Colors:
 
 | Use | Color |
 | --- | --- |
-| Dark background | `#111820` |
-| Text on dark, and primary buttons | `#E8E0CF` |
-| Accent on dark | `#5FBDB4` |
-| Light sections | `#F3EEE3` background, `#111820` text |
-| Accent on light (rules and underlines) | `#2B8C83` |
+| Page background (snow) | `#F6F9FC` light, `#0E1622` dark mode |
+| Text | `#111820` (brand navy) |
+| Buttons and the one accent | `#F7BF22` (skid steer yellow) |
+| Links | `#2B8C83` light, `#5FBDB4` dark (brand teal) |
+| Hero sky | gradient `#4F71B0` to `#D9B291` (the game's golden morning) |
 
-Body type is [Inter](https://fonts.google.com/specimen/Inter) Regular and SemiBold. Headings use [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), also from Google Fonts. Brand colors stay navy `#111820`, cream `#E8E0CF`, and teal `#5FBDB4`.
+Headings use [Lilita One](https://fonts.google.com/specimen/Lilita+One), the face of the SKIDSTEER logo. Body text uses [Nunito](https://fonts.google.com/specimen/Nunito). Both come from Google Fonts.
 
-Do not redraw the logo. The official files are in `assets/brand/`:
+The page follows the visitor's light or dark setting. Falling snow in the hero turns off when the visitor asks for reduced motion.
 
-- `logo_cabecalho_escuro.svg` — horizontal logo for dark backgrounds (site header)
-- `logo_cabecalho_claro.svg` — horizontal logo for light backgrounds (footer)
-- `simbolo_512.svg` — symbol used in the hero
-- Favicons, app icons, and `og-image_1200x630.png`
+Do not redraw the studio logo. The official files are in `assets/brand/`:
+
+- `logo_cabecalho_claro.svg`: horizontal logo for light backgrounds (header in light mode)
+- `logo_cabecalho_escuro.svg`: horizontal logo for dark backgrounds (header in dark mode, footer)
+- `simbolo_512.svg`, favicons, app icons and `og-image_1200x630.png`
 
 `favicon.ico` is also at the repository root so browsers that request `/favicon.ico` find it.
 
-## Game screenshots
+## Game pictures
 
-Screenshots are optimized WebP files in `assets/games/`, not in `assets/brand/`.
+SKIDSTEER pictures are WebP files in `assets/games/skidsteer/`:
 
-Fight & Rise! uses only these two:
+- `logo_skidsteer.webp`: game logo in the hero
+- `hero.webp`: town panorama under the hero
+- `azul_antes.webp` / `azul_depois.webp`: the drag-to-plow before and after slider
+- `maple`, `amarela`, `pinheiro`, `predio`, `corredor`, `topo`, `patio`, `mapa`: the screenshot strip. Captions live in the `shots` list in the script at the end of `index.html`.
 
-- `fightrise-fight.webp` — main card image
-- `fightrise-fighter-stats.webp` — gallery thumbnail
-
-Skidsteer: Every Last Flake uses:
-
-- `skidsteer-menu.webp` — main card image
-- `skidsteer-gameplay.webp` — gallery thumbnail
-
-Clicking an image opens the lightbox. Fight & Rise shots use pixelated image rendering only when the browser shows them larger than their file size.
+Fight & Rise! uses `assets/games/fightrise-fight.webp` (main picture) and `assets/games/fightrise-fighter-stats.webp` (small inset). Both keep their pixels sharp when scaled up.
 
 ## Fill in before launch
 
@@ -50,12 +46,12 @@ Social profiles are already linked:
 - YouTube: https://www.youtube.com/@symbiontstudio
 - Instagram: https://www.instagram.com/symbiontgames/
 
-There is no X or TikTok link. Steam pages are still placeholders. Search `index.html` for these keys:
+There is no X, TikTok, Discord or Reddit link. Steam pages are still placeholders. Search `index.html` for these keys:
 
 | Key | What to replace |
 | --- | --- |
-| `STEAM_FIGHT_AND_RISE` | Disabled button on Fight & Rise! |
-| `STEAM_SKIDSTEER` | Disabled button on Skidsteer: Every Last Flake |
+| `STEAM_SKIDSTEER` | Both Wishlist buttons and the Steam tile now jump to the Follow section. Point them at the Steam page. |
+| `STEAM_FIGHT_AND_RISE` | Add a Wishlist link to the Fight & Rise! card. |
 
 ## Preview locally
 

@@ -3,10 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Symbiont Games — Independent game studio</title>
-  <meta name="description" content="One human. Many intelligences. One vision. An independent game studio where human imagination and artificial intelligence come together to create unique gaming experiences.">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#111820">
+  <title>Symbiont Games</title>
+  <meta name="description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game.">
+  <meta name="theme-color" content="#4f71b0">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://symbiontgames.ca/">
 
@@ -14,8 +13,8 @@
   <meta property="og:site_name" content="Symbiont Games">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://symbiontgames.ca/">
-  <meta property="og:title" content="Symbiont Games — Independent game studio">
-  <meta property="og:description" content="One human. Many intelligences. One vision. An independent game studio where human imagination and artificial intelligence come together to create unique gaming experiences.">
+  <meta property="og:title" content="Symbiont Games">
+  <meta property="og:description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game.">
   <meta property="og:image" content="https://symbiontgames.ca/assets/brand/og-image_1200x630.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -23,8 +22,8 @@
   <meta property="og:image:alt" content="Symbiont Games">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Symbiont Games — Independent game studio">
-  <meta name="twitter:description" content="One human. Many intelligences. One vision. An independent game studio where human imagination and artificial intelligence come together to create unique gaming experiences.">
+  <meta name="twitter:title" content="Symbiont Games">
+  <meta name="twitter:description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game.">
   <meta name="twitter:image" content="https://symbiontgames.ca/assets/brand/og-image_1200x630.png">
   <meta name="twitter:image:alt" content="Symbiont Games">
 
@@ -38,7 +37,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&amp;family=Nunito:wght@500;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -53,326 +52,203 @@
       "https://www.youtube.com/@symbiontstudio",
       "https://www.instagram.com/symbiontgames/"
     ],
-    "description": "One human. Many intelligences. One vision. An independent game studio where human imagination and artificial intelligence come together to create unique gaming experiences."
+    "description": "Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game."
   }
   </script>
 </head>
 <body>
   <!--
-    SITE CONFIG — search these keys when filling placeholders.
-
-    YOUTUBE_URL
-      https://www.youtube.com/@symbiontstudio
-
-    INSTAGRAM_URL
-      https://www.instagram.com/symbiontgames/
-
-    STEAM_FIGHT_AND_RISE
-      where: #fight-and-rise button.button--wait
-      now:   disabled. Replace with a link when the Steam page exists.
+    SITE CONFIG: search these keys when filling placeholders.
 
     STEAM_SKIDSTEER
-      where: #skidsteer button.button--wait
-      game:  Skidsteer: Every Last Flake
-      now:   disabled. Replace with a link when the Steam page exists.
+      where: the two "Wishlist" buttons (nav + hero) and the Steam tile in #follow
+      now:   they jump to #follow. Point them at the Steam page when it exists.
 
-    Screenshots are WebP files in assets/games/. Do not put them in assets/brand/.
+    STEAM_FIGHT_AND_RISE
+      where: #fight-and-rise status pill. Add a Wishlist link when the Steam page exists.
+
+    Screenshots: assets/games/skidsteer/ and assets/games/fightrise-*.webp
   -->
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bank" viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="currentColor" d="M0 40 C80 10 160 14 230 34 S380 62 470 36 620 4 720 26 870 60 960 38 1110 6 1210 28 1360 54 1440 30 V70 H0Z"/></symbol>
+  <symbol id="steam" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><circle cx="15.5" cy="9" r="3.2" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="8.5" cy="15.5" r="2.2" fill="#fff"/><path d="M9 15l5-4.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="yt" viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="#e33"/><path d="M10 8.6v6.8l5.6-3.4z" fill="#fff"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f9b234"/><stop offset=".5" stop-color="#e3306c"/><stop offset="1" stop-color="#6a3fd1"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#igg)"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="#fff"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5L2.5 9.3l6.6-.8z" fill="#f7bf22" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+</svg>
 
-  <a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="home" href="#top" aria-label="Symbiont Games, home"><img class="lg-l" src="assets/brand/logo_cabecalho_claro.svg" alt="Symbiont Games" width="136" height="34"><img class="lg-d" src="assets/brand/logo_cabecalho_escuro.svg" alt="" width="136" height="34"></a>
+    <ul>
+      <li><a href="#game">Our game</a></li>
+      <li><a href="#studio">Studio</a></li>
+      <li><a href="#follow">Follow</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <!-- STEAM_SKIDSTEER --><a class="btn y" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg>Wishlist</a>
+  </div>
+</nav>
 
-  <header class="site-header">
-    <div class="wrap header__inner">
-      <a class="brand" href="#top">
-        <img class="logo" src="assets/brand/logo_cabecalho_escuro.svg" width="426" height="85" alt="Symbiont Games">
-      </a>
-      <nav class="nav" aria-label="Primary">
-        <ul>
-          <li><a href="#games">Games</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+<main id="main">
+<header class="hero" id="top">
+  <div id="snow" aria-hidden="true"></div>
+  <div class="txt">
+    <div>
+      <h1><img src="assets/games/skidsteer/logo_skidsteer.webp" alt="SKIDSTEER: Every Last Flake" width="1400" height="490"></h1>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero section" id="top" aria-labelledby="studio-title">
-      <div class="hero__motifs" aria-hidden="true">
-        <img class="motif motif--back" src="assets/brand/simbolo_512.svg" width="512" height="512" alt="">
-        <img class="motif motif--front" src="assets/brand/simbolo_512.svg" width="512" height="512" alt="">
+    <div>
+      <p>A calm, careful game about clearing snow with a twitchy little skid steer. Push every driveway, lot and sidewalk clean, and don't break a single mailbox doing it.</p>
+      <ul class="tags"><li>Free demo · January 2027</li><li>PC on Steam</li><li>Made for controllers</li></ul>
+      <div class="acts">
+        <!-- STEAM_SKIDSTEER --><a class="btn y" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam<small>Page coming soon</small></span></a>
+        <a class="btn w" href="https://www.youtube.com/@symbiontstudio"><svg aria-hidden="true"><use href="#yt"/></svg>Watch the devlog</a>
       </div>
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <p class="eyebrow">Independent game studio</p>
-          <h1 id="studio-title">Symbiont Games</h1>
-          <p class="hero__vision">One human. Many intelligences. One vision.</p>
-          <p class="hero__lead">An independent game studio where human imagination and artificial intelligence come together to create unique gaming experiences.</p>
-          <p class="rings" aria-hidden="true"><span></span></p>
-          <div class="actions">
-            <a class="button button--fill" href="#games">Explore our games</a>
-            <a class="button button--ghost" href="#about">Our story</a>
-          </div>
-        </div>
-        <img class="hero__mark" src="assets/brand/simbolo_512.svg" width="512" height="512" alt="">
-      </div>
-    </section>
-
-    <section class="games" id="games" aria-labelledby="games-title">
-      <div class="wrap games__intro">
-        <h2 id="games-title">Our Games</h2>
-        <p class="lede">Two games. Both made in Godot. Both coming to Steam.</p>
-      </div>
-
-      <article class="stage stage--fight" id="fight-and-rise">
-        <div class="wrap stage__layout">
-          <div class="stage__media">
-            <div class="stage__frame">
-              <button type="button" class="shots__open" data-gallery="fight" data-index="0" data-pixel="true">
-                <img src="assets/games/fightrise-fight.webp" width="1600" height="811" alt="Pixel-art MMA match in a cage during Fight &amp; Rise!, with a fighter on the ground and a referee beside the fence." loading="lazy" decoding="async">
-              </button>
-              <ul class="thumbs" aria-label="More Fight &amp; Rise! screenshots">
-                <li>
-                  <button type="button" data-gallery="fight" data-index="1" data-pixel="true">
-                    <img src="assets/games/fightrise-fighter-stats.webp" width="1600" height="956" alt="Fighter status screen in Fight &amp; Rise!, with a portrait and training stats." loading="lazy" decoding="async">
-                  </button>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div class="stage__copy">
-            <h3>Fight &amp; Rise!</h3>
-            <p class="meta">Godot · Pixel-art MMA management · Inspired by Punch Club</p>
-            <p>In 1947 an alien ship crashes in North America and scatters five fragments, one of them in Canada. You play a fighter who loses his first MMA fight and gets recruited by an alien who learned English from old movies left in an abandoned theater.</p>
-            <p>Train and fight across five cities. Each city has a quest to recover a piece of the ship. Expect 80s movie references and dry humor.</p>
-            <div class="card__foot">
-              <p class="badge">In development · Coming to Steam (Early Access)</p>
-              <!--
-                TODO: STEAM_FIGHT_AND_RISE
-                When the Steam page is live, replace this button with:
-                <a class="button" href="https://store.steampowered.com/app/APP_ID">Wishlist on Steam</a>
-              -->
-              <button type="button" class="button button--wait" disabled>Wishlist on Steam (coming soon)</button>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="stage stage--snow" id="skidsteer">
-        <div class="snow" aria-hidden="true">
-          <span></span><span></span><span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span><span></span><span></span>
-        </div>
-        <div class="wrap stage__layout">
-          <div class="stage__media">
-            <div class="stage__frame">
-              <button type="button" class="shots__open" data-gallery="skidsteer" data-index="0">
-                <img src="assets/games/skidsteer-menu.webp" width="1600" height="821" alt="Main menu of Skidsteer: Every Last Flake, a low-poly snow yard with the game logo and a yellow skid steer." loading="lazy" decoding="async">
-              </button>
-              <ul class="thumbs" aria-label="More Skidsteer: Every Last Flake screenshots">
-                <li>
-                  <button type="button" data-gallery="skidsteer" data-index="1">
-                    <img src="assets/games/skidsteer-gameplay.webp" width="1600" height="1052" alt="Yellow skid steer clearing a snowy driveway in Skidsteer: Every Last Flake." loading="lazy" decoding="async">
-                  </button>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div class="stage__copy">
-            <h3>Skidsteer: Every Last Flake</h3>
-            <p class="meta">Godot 4 · 3D · Fixed 3/4 camera</p>
-            <p>A relaxing, careful snow-removal sim. Pilot a skid steer, clear snow without damaging property, and grow a small winter business at your own pace.</p>
-            <ul class="pillars">
-              <li>Hard but rewarding piloting</li>
-              <li>Satisfying clearing</li>
-              <li>Care over haste</li>
-              <li>Grow at your own pace</li>
-            </ul>
-            <div class="card__foot">
-              <p class="badge">In development · Coming to Steam on PC · Full controller support</p>
-              <!--
-                TODO: STEAM_SKIDSTEER
-                Game: Skidsteer: Every Last Flake
-                When the Steam page is live, replace this button with:
-                <a class="button" href="https://store.steampowered.com/app/APP_ID">Wishlist on Steam</a>
-              -->
-              <button type="button" class="button button--wait" disabled>Wishlist on Steam (coming soon)</button>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <img class="about__mark" src="assets/brand/simbolo_512.svg" width="512" height="512" alt="" aria-hidden="true">
-      <div class="wrap about__copy">
-        <h2 id="about-title">The studio behind the games</h2>
-        <p class="about__vision">One human. Many intelligences. One vision.</p>
-        <p>Symbiont Games is an independent, one-person game studio based in Canada, exploring what's possible when human creativity and artificial intelligence work together.</p>
-        <p>Our name reflects our philosophy: <strong>symbiosis.</strong></p>
-        <p>Human imagination guides every creative decision. Artificial intelligence expands what's possible.</p>
-        <p>We don't believe every game needs to be bigger. We believe every game needs a personality of its own, meaningful mechanics, and a world worth spending time in.</p>
-        <p>Two games. Two very different worlds. One independent creator.</p>
-        <p class="about__close">Welcome to Symbiont Games.</p>
-      </div>
-    </section>
-
-    <div class="wave" aria-hidden="true">
-      <svg viewBox="0 0 1440 100" preserveAspectRatio="none" focusable="false">
-        <path fill="#f3eee3" d="M0 62c160 48 300-58 520-24s300 72 500 28 250-62 420-28v62H0Z"/>
-      </svg>
-    </div>
-    <div class="band">
-      <section class="section" id="contact" aria-labelledby="contact-title">
-        <div class="wrap">
-          <h2 id="contact-title">Contact</h2>
-          <p class="lede">For press, playtesting, or a hello. A real person reads this inbox.</p>
-          <p><a class="email" href="mailto:contato@symbiontgames.ca">contato@symbiontgames.ca</a></p>
-        </div>
-      </section>
-    </div>
-  </main>
-
-  <footer class="site-footer band">
-    <div class="wrap">
-      <div class="footer__grid">
-        <a class="brand" href="#top">
-          <img class="logo" src="assets/brand/logo_cabecalho_claro.svg" width="426" height="85" alt="Symbiont Games">
-        </a>
-        <nav aria-label="Social media">
-          <ul class="socials">
-            <li>
-              <a href="https://www.youtube.com/@symbiontstudio" target="_blank" rel="noopener noreferrer">YouTube</a>
-            </li>
-            <li>
-              <a href="https://www.instagram.com/symbiontgames/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            </li>
-          </ul>
-        </nav>
-      </div>
-      <p class="legal">© 2026 Symbiont Games</p>
-    </div>
-  </footer>
-
-  <div class="lightbox" id="lightbox" hidden>
-    <div class="lightbox__dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
-      <button type="button" class="lightbox__close" data-lightbox-close>Close</button>
-      <button type="button" class="lightbox__prev" data-lightbox-prev aria-label="Previous image">‹</button>
-      <img id="lightbox-img" alt="" width="1600" height="811">
-      <button type="button" class="lightbox__next" data-lightbox-next aria-label="Next image">›</button>
-      <p id="lightbox-caption"></p>
     </div>
   </div>
+  <img class="town" src="assets/games/skidsteer/hero.webp" alt="A snowy little town at sunrise, with an apartment building, pine trees and a road closed by striped barriers" width="1250" height="645">
+  <svg class="bank" aria-hidden="true"><use href="#bank"/></svg>
+</header>
 
-  <script>
-    (function () {
-      var dialog = document.getElementById("lightbox");
-      var frame = dialog.querySelector(".lightbox__dialog");
-      var image = document.getElementById("lightbox-img");
-      var caption = document.getElementById("lightbox-caption");
-      var items = [];
-      var index = 0;
-      var lastFocus = null;
+<section class="band" id="game">
+  <div class="wrap plow">
+    <div>
+      <div class="ba" id="ba" style="--p:55%">
+        <img src="assets/games/skidsteer/azul_depois.webp" alt="The blue house's driveway after the job: clean asphalt, snow piled neatly in the orange squares" width="680" height="316">
+        <img class="before" src="assets/games/skidsteer/azul_antes.webp" alt="" width="680" height="316">
+        <span class="handle"></span>
+        <span class="lab l1">After</span><span class="lab l2">Before</span>
+        <input type="range" id="plowRange" min="0" max="100" value="55" aria-label="Drag to plow the driveway: before and after">
+      </div>
+      <p class="cap">Drag the yellow handle to plow the blue house's driveway. Real before and after photos from the game's own gallery.</p>
+    </div>
+    <div>
+      <h2>Clear it. Every last flake.</h2>
+      <p style="margin-top:14px">Each job is a real little place with real neighbours. Push the snow into the right spots, never into the street, and earn up to three stars:</p>
+      <ul class="stars">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5M10 2.5h4M18.5 6.5l1.5-1.5"/></svg></span><div><b>Speed</b><span>Finish before the clock runs out.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.8l7.5 3v5.6c0 4.6-3.2 8.2-7.5 9.8-4.3-1.6-7.5-5.2-7.5-9.8V5.8z"/><path d="M8.6 12l2.4 2.4 4.4-4.6" stroke-linecap="round"/></svg></span><div><b>Safe driving</b><span>Don't bump the house, the mailbox or the hydrant. A bump on the wall brings the roof snow down.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3" stroke-dasharray="4 3"/><path d="M12 7v10M7.7 9.5l8.6 5M7.7 14.5l8.6-5" stroke-linecap="round"/></svg></span><div><b>Care</b><span>Pile the snow only where the client wants it.</span></div></li>
+      </ul>
+      <p class="seal"><svg aria-hidden="true"><use href="#star"/></svg>Get 100% and all three stars in one go to earn the golden Every Last Flake seal.</p>
+    </div>
+  </div>
+</section>
 
-      function collect(name) {
-        return Array.prototype.map.call(
-          document.querySelectorAll('[data-gallery="' + name + '"]'),
-          function (button) {
-            var shot = button.querySelector("img");
-            return {
-              src: shot.getAttribute("src"),
-              alt: shot.getAttribute("alt") || "",
-              width: shot.getAttribute("width"),
-              height: shot.getAttribute("height"),
-              pixel: button.getAttribute("data-pixel") === "true"
-            };
-          }
-        );
-      }
+<section class="band shots" aria-labelledby="shots-h">
+  <div class="wrap">
+    <div class="head">
+      <div><h2 id="shots-h">A little town under the snow</h2><p>Five jobs in the demo, from a quiet blue house to a whole apartment lot. Work in progress, straight from the game.</p></div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Previous picture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="next" aria-label="Next picture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="strip" id="strip" tabindex="0" aria-label="Screenshots"></div>
+  </div>
+</section>
 
-      function paint() {
-        var item = items[index];
-        image.classList.remove("is-pixelated");
-        image.width = item.width;
-        image.height = item.height;
-        image.onload = function () {
-          var scaledUp = item.pixel && image.clientWidth > image.naturalWidth;
-          image.classList.toggle("is-pixelated", scaledUp);
-        };
-        image.src = item.src;
-        caption.textContent = item.alt;
-        if (image.complete) {
-          image.classList.toggle("is-pixelated", item.pixel && image.clientWidth > image.naturalWidth);
-        }
-      }
+<section class="band" aria-labelledby="feat-h">
+  <div class="wrap">
+    <h2 id="feat-h">Made to be cozy, not easy</h2>
+    <div class="feats">
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10a5 5 0 0 1 4.8 6.4l-1.2 4a2.6 2.6 0 0 1-4.5.9L14.6 16H9.4l-1.5 2.3a2.6 2.6 0 0 1-4.5-.9l-1.2-4A5 5 0 0 1 7 7z"/><path d="M7 10.5v3M5.5 12h3"/><circle cx="16.5" cy="11" r=".6" fill="currentColor"/><circle cx="18" cy="13" r=".6" fill="currentColor"/></svg></span><h3>Controller first</h3><p>Built for a gamepad from day one. Keyboard and mouse work too, and every button can be remapped.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16M8 2.5c-.8 1 .8 2 0 3.5M12 2.5c-.8 1 .8 2 0 3.5"/></svg></span><h3>No Rush mode</h3><p>No timer and no failing. Just you, the snow and a relaxing soundtrack.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="13" height="15" rx="1.5" transform="rotate(-6 9.5 11.5)"/><rect x="8" y="6" width="13" height="15" rx="1.5" fill="var(--card)" transform="rotate(5 14.5 13.5)"/><path d="M10 16.5l3-3.5 2.5 2.5 1.6-1.6 2 2.2" stroke-linecap="round" transform="rotate(5 14.5 13.5)"/></svg></span><h3>Before and after</h3><p>Every finished job leaves two photos in your gallery. Very satisfying to look back on.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.8 5.5 3.8 9s-1.2 6.5-3.8 9c-2.6-2.5-3.8-5.5-3.8-9S9.4 5.5 12 3z"/></svg></span><h3>13 languages</h3><p>From English and Português to 日本語, 한국어 and Polski.</p></div>
+    </div>
 
-      function openAt(button) {
-        items = collect(button.getAttribute("data-gallery"));
-        index = Number(button.getAttribute("data-index")) || 0;
-        lastFocus = button;
-        dialog.hidden = false;
-        document.body.classList.add("is-locked");
-        paint();
-        dialog.querySelector("[data-lightbox-close]").focus();
-      }
+    <div class="fr" id="fight-and-rise" aria-labelledby="fr-h">
+      <div class="px"><img src="assets/games/fightrise-fight.webp" width="1600" height="811" alt="Pixel-art MMA match in a cage in Fight &amp; Rise!, with a fighter on the ground and a referee beside the fence." loading="lazy" decoding="async"><img class="inset" src="assets/games/fightrise-fighter-stats.webp" width="1600" height="956" alt="Fighter status screen in Fight &amp; Rise!, with a portrait and training stats." loading="lazy" decoding="async"></div>
+      <div>
+        <span class="status">Also in development · Steam Early Access</span>
+        <h3 id="fr-h" style="font-size:clamp(28px,3.4vw,40px)">Fight &amp; Rise!</h3>
+        <p style="margin-top:12px">A pixel-art MMA management game. In 1947 an alien ship crashes in North America and scatters five fragments, one of them in Canada. You're a fighter recruited by an alien who learned English from old movies. Train hard, fight across five cities, and enjoy plenty of 80s movie nods and dry humour.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-      function close() {
-        dialog.hidden = true;
-        document.body.classList.remove("is-locked");
-        image.removeAttribute("src");
-        if (lastFocus) lastFocus.focus();
-      }
+<svg class="bank" aria-hidden="true" style="color:var(--card)"><use href="#bank"/></svg>
+<section class="band" id="studio" style="background:var(--card);padding-top:clamp(20px,3vw,40px)">
+  <div class="wrap studio">
+    <svg class="sym" viewBox="0 0 520 330" role="img" aria-label="Two overlapping circles: Rafael and Claude, with the games in the middle">
+      <circle cx="190" cy="160" r="130" fill="none" stroke="var(--ink)" stroke-width="9"/>
+      <circle cx="330" cy="160" r="130" fill="none" stroke="var(--teal)" stroke-width="9"/>
+      <circle cx="260" cy="160" r="15" fill="var(--yel)" stroke="var(--ink)" stroke-width="3"/>
+      <text x="125" y="165" text-anchor="middle" fill="var(--ink)">Rafael</text>
+      <text x="125" y="186" text-anchor="middle" fill="var(--soft)" style="font-weight:600;font-size:14px">the human</text>
+      <text x="395" y="165" text-anchor="middle" fill="var(--teal)">Claude</text>
+      <text x="395" y="186" text-anchor="middle" fill="var(--soft)" style="font-weight:600;font-size:14px">the AI</text>
+      <text x="260" y="318" text-anchor="middle" fill="var(--ink)">the games happen in the middle</text>
+      <path d="M260 178 L260 296" stroke="var(--soft)" stroke-width="2" stroke-dasharray="3 5"/>
+    </svg>
+    <div>
+      <h2>One human and one AI, making games in the open</h2>
+      <p style="margin-top:16px">Symbiont Games is a tiny independent studio in Canada. The name comes from symbiosis: two very different minds that get further together than apart.</p>
+      <p>We don't hide how we work. Claude, an AI, writes most of the code and tools. Rafael comes up with the ideas, plays every build, makes the calls and sends things back until they feel right. Our goal is to show that a human and an AI can make games with real care and personality.</p>
+      <div class="duo">
+        <div><b>Rafael</b><span>Game design, direction, playtesting with a very honest family</span></div>
+        <div><b>Claude</b><span>Code, tools, and endless "let's try that again"</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<svg class="bank" aria-hidden="true" style="color:var(--yel);background:var(--card)"><use href="#bank"/></svg>
 
-      function step(delta) {
-        if (!items.length) return;
-        index = (index + delta + items.length) % items.length;
-        paint();
-      }
+<section class="band follow" id="follow" style="padding-top:clamp(16px,2vw,32px)">
+  <div class="wrap">
+    <h2>Come along for the ride</h2>
+    <p style="margin-top:12px;max-width:40em">We share devlogs, behind-the-scenes clips and the occasional snowbank fail. The Steam page opens soon, and a wishlist there helps us more than anything.</p>
+    <div class="links">
+      <!-- STEAM_SKIDSTEER: turn this div into a link to the Steam page --><div aria-disabled="true"><svg aria-hidden="true" style="color:#1b2838"><use href="#steam"/></svg><span><b>Steam</b><span>Page coming soon</span></span></div>
+      <a href="https://www.youtube.com/@symbiontstudio"><svg aria-hidden="true"><use href="#yt"/></svg><span><b>YouTube</b><span>@symbiontstudio</span></span></a>
+      <a href="https://www.instagram.com/symbiontgames"><svg aria-hidden="true"><use href="#ig"/></svg><span><b>Instagram</b><span>@symbiontgames</span></span></a>
+    </div>
+    <div class="mail" id="contact">
+      <span>Press, playtests or just hello? A real person reads every message:</span>
+      <a href="mailto:contato@symbiontgames.ca"><code>contato@symbiontgames.ca</code></a>
+      <button type="button" id="copy">Copy address</button>
+    </div>
+  </div>
+</section>
+</main>
 
-      document.addEventListener("click", function (event) {
-        var opener = event.target.closest("[data-gallery]");
-        if (opener) {
-          openAt(opener);
-          return;
-        }
-        if (dialog.hidden) return;
-        if (event.target.closest("[data-lightbox-close]") || event.target === dialog) close();
-        if (event.target.closest("[data-lightbox-prev]")) step(-1);
-        if (event.target.closest("[data-lightbox-next]")) step(1);
-      });
+<footer>
+  <svg class="bank" aria-hidden="true"><use href="#bank"/></svg>
+  <div class="band wrap" style="padding-block:28px 36px">
+    <img src="assets/brand/logo_cabecalho_escuro.svg" alt="Symbiont Games" width="120" height="30">
+    <span>SKIDSTEER: Every Last Flake is in development. Screenshots are work in progress.</span>
+    <span>© 2026 Symbiont Games</span>
+  </div>
+</footer>
 
-      document.addEventListener("keydown", function (event) {
-        if (dialog.hidden) return;
-        if (event.key === "Escape") {
-          event.preventDefault();
-          close();
-          return;
-        }
-        if (event.key === "ArrowLeft") {
-          event.preventDefault();
-          step(-1);
-        }
-        if (event.key === "ArrowRight") {
-          event.preventDefault();
-          step(1);
-        }
-        if (event.key !== "Tab") return;
-        var buttons = Array.prototype.filter.call(
-          frame.querySelectorAll("button"),
-          function (node) { return node.offsetParent !== null; }
-        );
-        if (!buttons.length) return;
-        var first = buttons[0];
-        var last = buttons[buttons.length - 1];
-        if (event.shiftKey && document.activeElement === first) {
-          event.preventDefault();
-          last.focus();
-        } else if (!event.shiftKey && document.activeElement === last) {
-          event.preventDefault();
-          first.focus();
-        }
-      });
-    })();
-  </script>
+<script>
+{
+  const shots=[
+    ['maple','Maple Mart','The corner store parking lot, with customers coming and going.'],
+    ['amarela','The yellow house','Night shift, in the middle of a blizzard.'],
+    ['pinheiro','Pine Street','Two neighbours, one shared driveway, very different wishes.'],
+    ['predio','Building 125','An apartment lot based on a real one, dumpsters and all.'],
+    ['corredor','Morning runners','Keep the path clear. They will not slow down for you.'],
+    ['topo','Mind the road','Snow pushed into the street counts as a fault.'],
+    ['patio','The company yard','Where you learn to drive the thing. It takes a minute.'],
+    ['mapa','Chapter 1: The Neighborhood','Drive between jobs on a little world map.']
+  ];
+  const strip=document.getElementById('strip');
+  strip.innerHTML=shots.map(([f,t,d])=>`<figure><img src="assets/games/skidsteer/${f}.webp" alt="${t}: ${d}" loading="lazy" width="1280" height="615"><figcaption>${t}<span>${d}</span></figcaption></figure>`).join('');
+  const step=dir=>{const fig=strip.querySelector('figure');const w=fig?fig.getBoundingClientRect().width+18:400;strip.scrollBy({left:dir*w,behavior:'smooth'})};
+  document.getElementById('prev').addEventListener('click',()=>step(-1));
+  document.getElementById('next').addEventListener('click',()=>step(1));
+  strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+  const ba=document.getElementById('ba'),r=document.getElementById('plowRange');
+  r.addEventListener('input',()=>ba.style.setProperty('--p',r.value+'%'));
+
+  const sn=document.getElementById('snow');let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+  sn.innerHTML=Array.from({length:46},()=>`<i style="left:${(rnd()*100).toFixed(1)}%;--s:${(2+rnd()*5).toFixed(1)}px;--d:${(7+rnd()*9).toFixed(1)}s;--w:-${(rnd()*14).toFixed(1)}s;--x:${(rnd()*80-40).toFixed(0)}px"></i>`).join('');
+
+  const cp=document.getElementById('copy');
+  cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('contato@symbiontgames.ca');cp.textContent='Copied!'}catch(e){cp.textContent='Select the address above'}setTimeout(()=>cp.textContent='Copy address',2200)});
+}
+</script>
 </body>
 </html>
