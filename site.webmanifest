@@ -1,12 +1,12 @@
 {
   "name": "Symbiont Games",
   "short_name": "Symbiont",
-  "description": "Solo indie studio making handcrafted games.",
+  "description": "One human and one AI, making calm, careful games in the open.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#111820",
-  "theme_color": "#111820",
+  "background_color": "#f6f9fc",
+  "theme_color": "#4f71b0",
   "lang": "en",
   "icons": [
     {
