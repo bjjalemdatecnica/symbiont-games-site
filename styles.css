@@ -144,3 +144,48 @@ footer .bank{color:var(--yel);transform:scaleY(-1)}
 .thumbs button[aria-pressed=true]{border-color:var(--yel)}
 .thumbs button:hover{border-color:color-mix(in srgb,var(--yel) 55%,transparent)}
 @media (max-width:460px){.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* hidden pages: /demo/, /news/, /demo/stats/ (not in the menu, shared by link only) */
+.page-hero{position:relative;background:linear-gradient(#4f71b0 0%,#7b86b4 40%,#b9a3a3 75%,#d9b291 100%);color:#fff;overflow:hidden;isolation:isolate}
+.page-hero .wrap{position:relative;z-index:2;padding:clamp(28px,5vw,60px) max(5vw,16px) clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.page-hero h1 img{width:min(480px,100%);filter:drop-shadow(0 6px 14px rgba(17,24,32,.35))}
+.page-hero p{font-size:19px;text-shadow:0 1px 8px rgba(30,40,80,.45);max-width:32em}
+.page-hero .shot{border-radius:18px;box-shadow:0 20px 40px -18px rgba(17,24,32,.6);aspect-ratio:16/9;object-fit:cover;width:100%}
+.page-hero .bank{position:absolute;bottom:-1px;left:0;z-index:3}
+.dl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:8px}
+.dl .btn{font-size:20px;min-height:60px;padding:12px 26px}
+.dl .btn svg{width:26px;height:26px}
+.dl .meta{font-weight:700;font-size:15px;opacity:.9;text-shadow:0 1px 6px rgba(30,40,80,.45)}
+.pill{display:inline-block;background:var(--yel);color:var(--navy);font-weight:800;font-size:15px;padding:4px 12px;border-radius:12px;margin-bottom:14px;text-shadow:none}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p,.card li{color:var(--soft);font-size:16px}
+.card ul,.card ol{margin:0;padding-left:20px}
+.card li{margin-bottom:6px}
+.card kbd{font:800 14px Nunito,sans-serif;background:var(--bg);border:1px solid var(--line);border-bottom-width:3px;border-radius:8px;padding:1px 7px;color:var(--ink)}
+.signup{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
+form[data-signup]{background:#fff;border-radius:20px;padding:clamp(18px,3vw,28px);box-shadow:0 4px 0 var(--yel2);color:var(--navy);display:grid;gap:14px}
+form[data-signup] label.f{font-weight:800;font-size:16px;display:grid;gap:6px}
+form[data-signup] input[type=email]{font:700 19px Nunito,sans-serif;padding:12px 14px;border-radius:12px;border:2px solid #c9d4e2;background:#f6f9fc;color:var(--navy);width:100%}
+form[data-signup] input[type=email]:focus{border-color:var(--navy);outline:none}
+form[data-signup] .ok-box{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;font-size:15px;font-weight:600;color:#33404f;cursor:pointer}
+form[data-signup] .ok-box input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--navy)}
+form[data-signup] button[type=submit]{justify-self:start}
+form[data-signup] button[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+form[data-signup] .fine{font-size:13px;color:#5b6879;margin:0}
+form[data-signup] .msg{font-weight:800;margin:0;min-height:1.4em}
+form[data-signup] .msg.ok{color:#1d7a4f}
+form[data-signup] .msg.bad{color:#b3261e}
+form[data-signup].done label.f,form[data-signup].done .ok-box,form[data-signup].done button{display:none}
+.stats table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.stats th,.stats td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+.stats th{font-size:14px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.stats td.n{font:400 26px/1 "Lilita One",sans-serif;text-align:right}
+.stats .total{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0}
+.stats .total div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;min-width:180px}
+.stats .total b{display:block;font:400 44px/1 "Lilita One",sans-serif;color:var(--ink)}
+.stats .total span{color:var(--soft);font-weight:700;font-size:15px}
+@media (max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.page-hero .wrap,.signup{grid-template-columns:minmax(0,1fr)}}
+.plain{min-height:100vh;display:flex;flex-direction:column}.plain main{flex:1}.plain footer .bank{color:var(--bg)}
