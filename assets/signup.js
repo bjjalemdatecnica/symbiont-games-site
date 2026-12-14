@@ -11,14 +11,14 @@ const SIGNUP = {
   kind: "google",
   google: {
     // GOOGLE_FORM: the "formResponse" address and the entry numbers of the 3 short-answer questions
-    action: "",              // https://docs.google.com/forms/d/e/<id>/formResponse
-    email: "entry.0",
-    consent: "entry.0",
-    source: "entry.0"
+    action: "https://docs.google.com/forms/d/e/1FAIpQLSecW3IEwaHiYP_yzbNUJJh0SKnHNfKhXsj2gg98hmzEodUwBw/formResponse",
+    email: "entry.625524466",
+    consent: "entry.729459583",
+    source: "entry.1795015158"
   },
   mailerlite: { action: "" }
 };
-const CONSENT_TEXT = "Yes, email me news about SKIDSTEER and Symbiont Games. I can unsubscribe at any time.";
+const CONSENT_TEXT = "Yes, send me news about SKIDSTEER and other Symbiont Games titles by email. You can unsubscribe at any time. Symbiont Games, Winnipeg, MB · contato@symbiontgames.ca";
 
 document.querySelectorAll("form[data-signup]").forEach(form => {
   const email = form.querySelector("input[type=email]");
