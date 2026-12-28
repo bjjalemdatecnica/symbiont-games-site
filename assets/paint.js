@@ -1,25 +1,13 @@
 /* Sunday Painters: the little canvas you can paint on the home page.
-   The drawings, their numbers and their colors are the first three artworks of the game (obras.json).
-   Same rules as the game: paint only sticks to squares with its own number, and the tools get bigger.
-   Each digit of "grid" is a color, counted from 1. */
+   Paint only sticks to squares with its own number. Each digit of "grid" is a color, counted from 1. */
 {
-  const WORKS = [
-    {"name":"Red poppy","w":16,"colors":["#c42628","#f0563c","#281c2c","#ece0be"],"grid":"4444444444444444444111144111144444122221122221444122222112222214122222211222222112222213312222211122213333122211411113333331111441111333333111141122213333122211122222133122222112222221122222214122222112222214441222133122214444411143341114444444444334444444"},
-    {"name":"Monarch butterfly","w":24,"colors":["#261a22","#ec7a1e","#fab03c","#faf4e4","#a8c8ce"],"grid":"555555555551155555555555555555555515515555555555511111555515515555111115114141115551155511141411142222211551155112222241112222122151151221222211142212222111111222212241114221222211112222122411512222122221122221222215511221222221122222122115514122212221122212221415551112221221122122211155555511112211112211115555555551221111111122155555555512223121121322215555555142212221122212241555555112221221122122211555555142222211112222241555555114221151151122411555555511411551155114115555555551115555555511155555555555555555555555555555555555555555555555555555555555555555555555555555"},
-    {"name":"Kingfisher","w":32,"colors":["#182646","#1e62b0","#4abad6","#f08026","#a04a26","#faeed4","#96b28c","#c4d4aa"],"grid":"7777777777777777777777777777777777777777777777777777777777777777777777777777888888887777777777777777777777882222888888777777777777777777882232232288888877777777777777788232232222288888877777777777778882222232232288888877777777777881122612222222888888877777777111111441122232328888888777777111111114444442222288888888777771778888444444444666888888887777777888888266644466662888888887777778888882666666666622888888877777788888886666666223222888888777777888888866666662223228888887777778888888444444422332328888877777788888844444444222232228888777777888888444444444223323288887777778888884444444442221322288877777778888844444444422211132887777777788888444444444422131118877777777788888544444444222131187777777777888885444444444221111877777777777888845444444444211117777777777777888855444444442211177777777777777888855545544825555555555777777777785555555555555555555517555555555555555555511111111111155555555551111111111111211177777111111111111777777777722211777771777777777777777777777722117777777777777777777777777777777777777"}
-  ];
-  // squares painted in total before each tool arrives, and how many squares around the pointer it covers
-  const TOOLS = [
-    { from: 0, reach: 0, img: "tool_brush", name: "Small brush" },
-    { from: 60, reach: 1.25, img: "tool_wide", name: "Wide brush" },
-    { from: 190, reach: 2.3, img: "tool_shotgun", name: "Paint shotgun" },
-    { from: 600, reach: 3.7, img: "tool_gun", name: "Paintball machine gun" }
-  ];
+  const work = {"name":"Red poppy","w":16,"colors":["#c42628","#f0563c","#281c2c","#ece0be"],"grid":"4444444444444444444111144111144444122221122221444122222112222214122222211222222112222213312222211122213333122211411113333331111441111333333111141122213333122211122222133122222112222221122222214122222112222214441222133122214444411143341114444444444334444444"};
+  const REACH = .8; // how far around the pointer the brush paints, in squares
   const $ = id => document.getElementById(id);
-  const cv = $("easel"), cx = cv.getContext("2d"), cans = $("cans"), tool = $("ptool"), say = $("psay"),
+  const cv = $("easel"), cx = cv.getContext("2d"), cans = $("cans"), say = $("psay"),
         help = $("phelp"), next = $("pnext"), cur = $("pcur"), tip = $("ptip");
   const PAPER = "#f3eee2", INK = "#281c2c";
-  let k = 0, work, done, left, color = 1, total = 0, level = 0, C = 40, down = false, last = null, auto = 0;
+  let done, left, color = 1, C = 40, down = false, last = null, auto = 0;
 
   const dark = h => { const n = parseInt(h.slice(1), 16); return ((n >> 16) * 3 + (n >> 8 & 255) * 6 + (n & 255)) / 10 < 140; };
 
@@ -51,12 +39,8 @@
     tip.style.backgroundColor = work.colors[n - 1];
     cans.querySelectorAll("button").forEach((b, j) => b.setAttribute("aria-pressed", j === n - 1));
   }
-  function showTool() {
-    const t = TOOLS[level];
-    tool.innerHTML = `<img src="assets/games/sundaypainters/${t.img}.webp" alt=""><span>${t.name}</span>`;
-  }
-  function start(n) {
-    k = n; work = WORKS[k]; stop();
+  function start() {
+    stop();
     done = new Uint8Array(work.grid.length); left = work.colors.map(() => 0);
     for (const g of work.grid) left[g - 1]++;
     C = Math.floor(960 / work.w); cv.width = cv.height = C * work.w;
@@ -68,10 +52,7 @@
   }
   function fill(i) {
     if (done[i] || +work.grid[i] !== color) return;
-    done[i] = 1; left[color - 1]--; total++; cell(i);
-    if (level + 1 < TOOLS.length && total >= TOOLS[level + 1].from) {
-      level++; showTool(); say.textContent = `New tool: ${TOOLS[level].name.toLowerCase()}!`;
-    }
+    done[i] = 1; left[color - 1]--; cell(i);
     if (left[color - 1]) return;
     const b = cans.children[color - 1]; b.classList.add("ok"); b.textContent = "✓"; b.setAttribute("aria-label", `Color ${color}, finished`);
     stop();
@@ -79,12 +60,11 @@
     if (go >= 0) return pick(go + 1);
     say.textContent = `${work.name}, finished! ${done.length.toLocaleString("en-CA")} squares, all yours.`;
     help.hidden = true; next.hidden = false;
-    next.textContent = k + 1 < WORKS.length ? `Next: ${WORKS[k + 1].name}` : "Start over";
   }
   function dab(x, y) { // x, y in squares
-    const r = TOOLS[level].reach, was = color, on = [];
+    const r = REACH, was = color, on = [];
     for (let j = Math.floor(y - r); j <= y + r; j++) for (let i = Math.floor(x - r); i <= x + r; i++)
-      if (i >= 0 && j >= 0 && i < work.w && j < work.w && (r < 1 || Math.hypot(i + .5 - x, j + .5 - y) <= r)) on.push(j * work.w + i);
+      if (i >= 0 && j >= 0 && i < work.w && j < work.w && (Math.floor(x) === i && Math.floor(y) === j || Math.hypot(i + .5 - x, j + .5 - y) <= r)) on.push(j * work.w + i);
     for (const i of on) if (color === was) fill(i); // a finished color stops the stroke
   }
   const at = e => { const b = cv.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * work.w, (e.clientY - b.top) / b.height * work.w]; };
@@ -112,8 +92,8 @@
     help.textContent = "Stop";
     auto = setInterval(() => { for (let s = 0; s < per && auto; s++) mine.length ? fill(mine.shift()) : stop(); }, 25);
   });
-  next.addEventListener("click", () => { const n = (k + 1) % WORKS.length; if (!n) { total = 0; level = 0; showTool(); } start(n); });
+  next.addEventListener("click", start);
 
-  showTool(); start(0);
+  start();
   if (document.fonts) document.fonts.ready.then(all);
 }

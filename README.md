@@ -47,16 +47,14 @@ They are screenshots of the Unity version of the game, taken in December 2026. T
 
 Sunday Painters files are in `assets/games/sundaypainters/`:
 
-- `logo_sunday_painters.webp`: the name as the game's title screen draws it (same letters, first set of paints)
-- `friends.webp`: picture in the opening, and the still shown before the clip plays
-- `reef.mp4`: the four-second clip, no sound. It plays only while it is on screen and stays still for visitors who ask for reduced motion
-- `studio`, `painting`, `chapel`: the three pictures under the clip
-- `art_*.png`: the seven main works, one pixel per square. The page scales them all by the same amount (`--u` in `styles.css`)
-- `tool_*.webp`, `cursor_*.webp`: the game's own tool icons, and the brush that follows the mouse
+- `logo_sunday_painters.webp`: the game logo
+- `easel.webp`: picture in the opening
+- `room.webp`: picture under the canvas
+- `cursor_*.webp`: the brush that follows the mouse
 
-The canvas visitors can paint is `assets/paint.js`. It holds the first three artworks of the game (number grids and colors) and the four tools.
+The canvas visitors can paint is `assets/paint.js`.
 
-Pictures come from the game, versions 0.1 to 0.9.2, December 2026. Before using a new one, check that it shows no save names, personal photos or DEV buttons.
+The Sunday Painters part is short on purpose until its Steam page exists. Do not add pictures or details of the game before that. This repository is public: that goes for files and comments too.
 
 `assets/email/` holds the pictures of the welcome email. Do not delete or rename them.
 

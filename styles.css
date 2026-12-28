@@ -59,7 +59,7 @@ nav ul a:hover{color:var(--teal)}
 .sk h2 img{filter:drop-shadow(0 6px 14px rgba(17,24,32,.35))}
 .sk .pic{object-position:50% 60%}
 .sp{background:#efe8da;color:var(--navy)}
-.sp .pic{object-position:100% 100%}
+.sp .pic{object-position:60% 40%}
 #top{position:relative}
 #top>.bank{position:absolute;bottom:-1px;left:0;z-index:3}
 .dates{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px;padding:0;list-style:none}
@@ -142,12 +142,8 @@ nav ul a:hover{color:var(--teal)}
 :root{--sun:light-dark(#f4ecdd,#1d1a1c);--sunline:light-dark(#dccfb8,#3a3436);--wood:#b98a5a}
 .edge{display:block;width:100%;height:clamp(32px,4.4vw,64px);margin-bottom:-1px}.edge path{fill:var(--sun)}
 .sun{background:var(--sun);--card:light-dark(#fffaf0,#29252a);--line:var(--sunline);--bg:var(--sun);--soft:light-dark(#5d5348,#bdb2a8)}
-.sun+.sun{padding-top:0}
 .sign{width:min(400px,100%);margin:0 0 26px -4px}
-.pot{display:flex;align-items:center;gap:16px;margin-top:22px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:18px}
-.pot p{margin:0;font-weight:700}
-.ptool{flex:none;width:112px;text-align:center;font-weight:800;font-size:14px;line-height:1.2;color:var(--soft)}
-.ptool img{height:56px;width:auto;max-width:100%;object-fit:contain;margin:0 auto 6px}
+.pot{margin:22px 0 0;padding:16px 20px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:18px}
 .cv{position:relative;border:14px solid var(--wood);border-radius:6px;box-shadow:0 0 0 3px #281c2c,inset 0 0 0 3px #281c2c,0 22px 40px -22px rgba(40,28,44,.6);max-width:600px;margin:3px auto 0}
 .cv canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:crosshair;background:#f3eee2}
 .pcur{position:absolute;left:0;top:0;width:96px;height:102px;pointer-events:none;display:none;background:url(assets/games/sundaypainters/cursor_brush.webp) 0 0/100% 100%}
@@ -160,24 +156,10 @@ nav ul a:hover{color:var(--teal)}
 #cans button.ok{opacity:.55;cursor:default}
 .mini{min-height:44px;border-radius:12px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:800 15px Nunito,sans-serif;padding:8px 16px;cursor:pointer}
 [hidden]{display:none!important}
-/* every work at the same scale: --u is the size of one painted square */
-.wall{--u:2px;list-style:none;margin:34px 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px 14px}
-.wall li{font-size:14px;line-height:1.3;width:min-content;min-width:86px}
-.wall img{width:calc(var(--w)*var(--u) + 12px);max-width:none;height:auto;border:6px solid var(--wood);outline:2px solid #281c2c;image-rendering:pixelated;margin-bottom:12px;box-shadow:0 12px 18px -12px rgba(40,28,44,.7)}
-.wall b{display:block}.wall span{color:var(--soft);white-space:nowrap}
-.tools{list-style:none;margin:44px 0 0;padding:26px 0 0;border-top:6px solid var(--wood);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.ti{height:104px;display:flex;align-items:center;margin-bottom:12px}
-.ti img{max-height:104px;width:auto}
-.tools b{display:block;font:400 21px/1.15 "Lilita One",sans-serif;margin-bottom:4px}
-.tools li>span:last-child{color:var(--soft);font-size:16px}
-.film{position:relative;border-radius:18px;overflow:hidden;background:#281c2c}
-.film video{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
-.film button{position:absolute;right:16px;bottom:16px;width:52px;height:52px;border-radius:14px;border:0;background:rgba(17,24,32,.75);color:#fff;cursor:pointer;display:grid;place-items:center}
-.film button svg{width:28px;height:28px}
-.film button.on svg path{d:path("M6 5h4v14h-4zM14 5h4v14h-4z")}
-.duo2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px 48px;align-items:center;margin-top:26px}
-.duo2 p{margin:0;font-size:18px}
-.sun .chaps{margin-top:40px}.sun .feats{margin-top:44px}
+.room{margin:clamp(40px,5vw,72px) auto 0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px clamp(24px,4vw,56px);align-items:center}
+.room img{width:100%;border-radius:18px}
+.room h3{font-size:clamp(26px,3vw,36px)}
+.room p{margin:10px 0 0;font-size:18px;color:var(--soft)}
 
 /* studio */
 .studio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
@@ -207,8 +189,8 @@ footer .bank{color:var(--yel);transform:scaleY(-1)}
 
 @media (max-width:760px){.chaps{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.links{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:760px){.two,.plow,.studio,.duo2,.sky .txt{grid-template-columns:minmax(0,1fr)}.half h2{height:auto}.half h2 img{height:auto;width:min(420px,100%)}.half .pic,.half .plat,.half .btn.w{display:none}.half .txt{padding-bottom:26px}.half.sp .txt{padding-bottom:58px}.sky p{font-size:17px}.town{aspect-ratio:4/3;object-position:88% 70%}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.wall{justify-content:flex-start;gap:26px 22px}.film video{aspect-ratio:16/9}nav ul{margin-left:0;width:100%;justify-content:space-between}.half p,.open p{font-size:17px}}
-@media (max-width:460px){.feats,.duo{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%;justify-content:center}nav .y,nav .xs{display:none}.wall{--u:min(2px,.52vw)}nav ul{gap:4px 8px}nav ul a{font-size:clamp(12.5px,3.8vw,15px);padding:10px 2px}.half .dates{width:100%;max-width:360px}.pot{align-items:flex-start}}
+@media (max-width:760px){.two,.plow,.studio,.room,.sky .txt{grid-template-columns:minmax(0,1fr)}.half h2{height:auto}.half h2 img{height:auto;width:min(420px,100%)}.half .pic,.half .plat,.half .btn.w{display:none}.half .txt{padding-bottom:26px}.half.sp .txt{padding-bottom:58px}.sky p{font-size:17px}.town{aspect-ratio:4/3;object-position:88% 70%}nav ul{margin-left:0;width:100%;justify-content:space-between}.half p,.open p{font-size:17px}}
+@media (max-width:460px){.feats,.duo{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%;justify-content:center}nav .y,nav .xs{display:none}nav ul{gap:4px 8px}nav ul a{font-size:clamp(12.5px,3.8vw,15px);padding:10px 2px}.half .dates{width:100%;max-width:360px}}
 
 /* hidden pages: /demo/, /news/, /demo/stats/ (not in the menu, shared by link only) */
 .page-hero{position:relative;background:linear-gradient(#4f71b0 0%,#7b86b4 40%,#b9a3a3 75%,#d9b291 100%);color:#fff;overflow:hidden;isolation:isolate}

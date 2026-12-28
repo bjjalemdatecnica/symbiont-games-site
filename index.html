@@ -95,7 +95,7 @@
 <main id="main">
 <header id="top">
   <div class="band open">
-    <h1>Clear some snow, or paint a chapel?</h1>
+    <h1>Clear some snow, or paint a picture?</h1>
     <p>Two cozy games from a very small studio, both in the works right now.</p>
   </div>
   <div class="two">
@@ -115,15 +115,15 @@
     <section class="half sp" aria-label="Sunday Painters">
       <div class="txt">
         <h2><img src="assets/games/sundaypainters/logo_sunday_painters.webp" alt="Sunday Painters" width="1252" height="532"></h2>
-        <p>Paint pixel art by numbers, alone or with friends, all the way up to the ceiling of a chapel.</p>
+        <p>Paint pixel art by numbers, alone or with friends.</p>
         <!-- RELEASE --><ul class="dates"><li><b>Demo</b><span>Q1 2027</span></li><li><b>Full game</b><span>Coming soon</span></li></ul>
         <div class="acts">
           <a class="btn y" href="#sunday-painters">See the game</a>
           <!-- STEAM_SUNDAY_PAINTERS --><a class="btn w" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist<small>Steam page soon</small></span></a>
         </div>
-        <p class="plat">For PC on Steam. One to four players online.</p>
+        <p class="plat">For PC on Steam.</p>
       </div>
-      <img class="pic" src="assets/games/sundaypainters/friends.webp" alt="Two painters in berets, seen from behind, fill a wall-sized pixel art coral reef with paintball guns" width="1600" height="900" fetchpriority="high">
+      <img class="pic" src="assets/games/sundaypainters/easel.webp" alt="A brush dripping orange paint fills in a pixel art kingfisher on an easel, with a friend looking on" width="1400" height="875" fetchpriority="high">
     </section>
   </div>
   <svg class="bank" aria-hidden="true"><use href="#bank"/></svg>
@@ -204,68 +204,24 @@
 </section>
 
 <svg class="edge" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64V22H96V10H176V30H288V18H400V40H496V26H624V8H720V34H848V20H944V44H1072V28H1168V12H1264V32H1360V18H1440V64Z"/></svg>
+<!-- Short on purpose until the Steam page exists. -->
 <section class="band sun" id="sunday-painters" aria-labelledby="sp-h">
   <div class="wrap plow">
     <div>
       <img class="sign" src="assets/games/sundaypainters/logo_sunday_painters.webp" alt="Sunday Painters" loading="lazy" width="1252" height="532">
       <h2 id="sp-h">Go on, paint something</h2>
-      <p style="margin-top:14px">This is the first canvas of the game. Pick a color and brush over the squares with its number. Paint only sticks where it belongs, so you can't ruin anything.</p>
-      <p>In the game you do it in first person, in a sunny studio with real buckets to fill, carry and lose track of. You start with one of them and a very small brush. Every square pays a little, and the money buys better tools.</p>
-      <div class="pot">
-        <span id="ptool" class="ptool"></span>
-        <p id="psay" role="status" aria-live="polite">Red poppy. Pick a color, then brush over its number.</p>
-      </div>
+      <p style="margin-top:14px">Pick a color and brush over the squares with its number. Paint only sticks where it belongs, so you can't ruin anything.</p>
+      <p class="pot" id="psay" role="status" aria-live="polite">Red poppy. Pick a color, then brush over its number.</p>
     </div>
     <div class="easel">
       <div class="cv"><canvas id="easel" width="960" height="960" role="img"></canvas><span class="pcur" id="pcur" aria-hidden="true"><i id="ptip"></i></span></div>
-      <div class="cans"><div id="cans" role="group" aria-label="Colors"></div><button type="button" class="mini" id="phelp">Paint this color for me</button><button type="button" class="btn y" id="pnext" hidden>Next canvas</button></div>
+      <div class="cans"><div id="cans" role="group" aria-label="Colors"></div><button type="button" class="mini" id="phelp">Paint this color for me</button><button type="button" class="btn y" id="pnext" hidden>Paint it again</button></div>
     </div>
   </div>
-</section>
-
-<section class="band sun" aria-labelledby="grow-h">
-  <div class="wrap">
-    <h2 id="grow-h">The canvases grow. So do the brushes.</h2>
-    <p class="lead">These are the seven main works, all drawn to the same scale. The first is done in minutes. By the last one you'll want something bigger than a brush.</p>
-    <ul class="wall">
-      <li><img src="assets/games/sundaypainters/art_poppy.png" alt="Red poppy" width="16" height="16" style="--w:16" loading="lazy"><b>Red poppy</b><span>256 squares</span></li>
-      <li><img src="assets/games/sundaypainters/art_butterfly.png" alt="Butterfly" width="24" height="24" style="--w:24" loading="lazy"><b>Butterfly</b><span>576 squares</span></li>
-      <li><img src="assets/games/sundaypainters/art_kingfisher.png" alt="Kingfisher" width="32" height="32" style="--w:32" loading="lazy"><b>Kingfisher</b><span>1,024 squares</span></li>
-      <li><img src="assets/games/sundaypainters/art_eye.png" alt="Human eye" width="48" height="48" style="--w:48" loading="lazy"><b>Human eye</b><span>2,304 squares</span></li>
-      <li><img src="assets/games/sundaypainters/art_lake.png" alt="Mountain lake" width="96" height="64" style="--w:96" loading="lazy"><b>Mountain lake</b><span>6,144 squares</span></li>
-      <li><img src="assets/games/sundaypainters/art_waterfall.png" alt="Forest waterfall" width="96" height="128" style="--w:96" loading="lazy"><b>Forest waterfall</b><span>12,288 squares</span></li>
-      <li><img src="assets/games/sundaypainters/art_reef.png" alt="Coral reef" width="160" height="96" style="--w:160" loading="lazy"><b>Coral reef</b><span>15,360 squares</span></li>
-    </ul>
-    <ul class="tools">
-      <li><span class="ti"><img src="assets/games/sundaypainters/tool_brush.webp" alt="" width="183" height="195" loading="lazy"></span><b>Small brush</b><span>One square at a time, and it takes a few strokes.</span></li>
-      <li><span class="ti"><img src="assets/games/sundaypainters/tool_wide.webp" alt="" width="195" height="194" loading="lazy"></span><b>Wide brush</b><span>Two squares in every stroke, up, down or sideways.</span></li>
-      <li><span class="ti"><img src="assets/games/sundaypainters/tool_shotgun.webp" alt="" width="210" height="71" loading="lazy"></span><b>Paint shotgun</b><span>Four squares a shot. Dip the little tank in a bucket.</span></li>
-      <li><span class="ti"><img src="assets/games/sundaypainters/tool_gun.webp" alt="" width="197" height="118" loading="lazy"></span><b>Paintball machine gun</b><span>A hose straight into the bucket. Far too powerful, and we like it that way.</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="band sun" aria-labelledby="fri-h">
-  <div class="wrap">
-    <div class="film"><video id="reef" src="assets/games/sundaypainters/reef.mp4" poster="assets/games/sundaypainters/friends.webp" muted loop playsinline preload="none" width="1280" height="720" aria-label="Two painters cover a coral reef canvas the size of a wall with paintball guns"></video><button type="button" id="reefBtn" aria-label="Play the clip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div>
-    <div class="duo2">
-      <h2 id="fri-h">Bring up to three friends</h2>
-      <p>One fetches the paint, one climbs the scaffold, one says "you missed a spot". The biggest works cover a whole wall, and they go a lot faster with company.</p>
-    </div>
-    <div class="chaps">
-      <article><img src="assets/games/sundaypainters/studio.webp" alt="A bright studio with tall arched windows, an easel with a painter at work, and two finished paintings on the wall" loading="lazy" width="1400" height="788"><h3>Your studio</h3><p>It starts almost empty. Finished paintings go up on the walls and bring the color in.</p></article>
-      <article><img src="assets/games/sundaypainters/painting.webp" alt="First person view: a brush dripping orange paint fills in a pixel art kingfisher, with a friend and a bucket beside the easel" loading="lazy" width="1600" height="900"><h3>Your brush</h3><p>Dip it, watch it drip, fill the square. Every stroke leaves its mark on the canvas.</p></article>
-      <article><img src="assets/games/sundaypainters/chapel.webp" alt="Looking up at the chapel ceiling, covered in pixel art tributes to famous paintings, with scaffolds below" loading="lazy" width="1600" height="900"><h3>And one day, the chapel</h3><p>More than 60,000 squares overhead: our pixel art tribute to seven great painters.</p></article>
-    </div>
-    <div class="feats">
-      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 2.9-6.5 6.5-6.5s6.5 2.5 6.5 6.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14c2.2 1 3.5 3.1 3.5 6"/></svg></span><h3>One shared studio</h3><p>One wallet, one shelf of paint and voice chat built in. Everybody brings their own brush.</p></div>
-      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></span><h3>Mind the clock</h3><p>A working day lasts six minutes. Paint past bedtime and your hands start to shake. Keep going and you may see things.</p></div>
-      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/><path d="M10.5 9.2v5.6l4.5-2.8z"/></svg></span><h3>Watch the day back</h3><p>When everyone is asleep, the day plays again in fast-forward, square by square.</p></div>
-      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="14" rx="1.5"/><path d="M8.5 6L12 2.5 15.5 6M7 16.5l3.5-4 2.5 2.5 1.5-1.5 2.5 3"/></svg></span><h3>Hang it or sell it</h3><p>25 free artworks to paint between the big ones, from a sliced lemon to the Milky Way. Keep your favorites on the wall.</p></div>
-      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2.5"/><path d="M7 8l9-4.5"/><circle cx="8.5" cy="14" r="2.8"/><path d="M14.5 12.5h3.5M14.5 15.5h3.5"/></svg></span><h3>A radio by the bed</h3><p>Calm guitar while you work. Change the song, turn it down or switch it off. And water the plants.</p></div>
-      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Easy on the eyes</h3><p>Every color has a number, there is help for colorblind players, and controllers work too.</p></div>
-    </div>
-  </div>
+  <figure class="wrap room">
+    <img src="assets/games/sundaypainters/room.webp" alt="A bright studio with tall arched windows, where a painter in a green beret works at an easel" loading="lazy" width="1056" height="594">
+    <figcaption><h3>There is more in the studio</h3><p>We'll show you around when the Steam page opens.</p></figcaption>
+  </figure>
 </section>
 
 <svg class="bank" aria-hidden="true" style="color:var(--card);background:var(--sun)"><use href="#bank"/></svg>
@@ -342,13 +298,6 @@
 
   const ba=document.getElementById('ba'),r=document.getElementById('plowRange');
   r.addEventListener('input',()=>ba.style.setProperty('--p',r.value+'%'));
-
-  // the clip plays by itself while it is on screen, unless the visitor asked for less motion or paused it
-  const vid=document.getElementById('reef'),vb=document.getElementById('reefBtn');let held=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const vs=()=>{vb.classList.toggle('on',!vid.paused);vb.setAttribute('aria-label',vid.paused?'Play the clip':'Pause the clip')};
-  vid.addEventListener('play',vs);vid.addEventListener('pause',vs);
-  vb.addEventListener('click',()=>{if(vid.paused){held=false;vid.play().catch(()=>{})}else{held=true;vid.pause()}});
-  new IntersectionObserver(([e])=>{if(!e.isIntersecting)vid.pause();else if(!held)vid.play().catch(()=>{})},{threshold:.35}).observe(vid);
 
   const sn=document.getElementById('snow');let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
   sn.innerHTML=Array.from({length:46},()=>`<i style="left:${(rnd()*100).toFixed(1)}%;--s:${(2+rnd()*5).toFixed(1)}px;--d:${(7+rnd()*9).toFixed(1)}s;--w:-${(rnd()*14).toFixed(1)}s;--x:${(rnd()*80-40).toFixed(0)}px"></i>`).join('');
