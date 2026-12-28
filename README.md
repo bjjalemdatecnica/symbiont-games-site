@@ -33,9 +33,19 @@ Do not redraw the studio logo. The official files are in `assets/brand/`:
 SKIDSTEER pictures are WebP files in `assets/games/skidsteer/`:
 
 - `logo_skidsteer.webp`: game logo in the hero
-- `hero.webp`: town panorama under the hero
-- `azul_antes.webp` / `azul_depois.webp`: the drag-to-plow before and after slider (a three-star job; the stars are drawn by the page)
-- `maple`, `amarela`, `pinheiro`, `predio`, `topo`, `patio`, `mapa`: the screenshot strip. Captions live in the `shots` list in the script at the end of `index.html`.
+- `town.webp`: town picture under the hero
+- `blue_before.webp` / `blue_after.webp`: the drag-to-plow before and after slider, taken from the same camera (the stars are drawn by the page)
+- `job1` to `job5`, `machine`, `map`: the screenshot strip. Captions live in the `shots` list in the script at the end of `index.html`.
+- `valley.webp`, `ch1`, `ch2`, `ch3`: the full game section (valley map and one picture per chapter)
+- `share.jpg` (1200x630): link preview for the news and demo pages
+
+They are screenshots of the Unity version of the game, taken in December 2026. To swap one, keep the file name and the proportions.
+
+`assets/email/` holds the pictures of the welcome email. Do not delete or rename them.
+
+## Release dates
+
+"Free Demo: Early Q1 2027" and "Full game: Coming soon" are written by hand. Search the HTML files for `Q1 2027` and `Coming soon` to change them.
 
 Fight & Rise! pictures are in `assets/games/fightrise/` (1280x720, from the demo build). The big picture and its caption change when a thumbnail is clicked; the list and captions are the `fr` list in the script at the end of `index.html`. Pixels stay sharp when scaled.
 
