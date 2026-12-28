@@ -6,7 +6,7 @@ Static website for [Symbiont Games](https://symbiontgames.ca/), a tiny independe
 
 Visible copy lives in `index.html`. Layout and color live in `styles.css`. A comment at the top of `styles.css` sums up the look.
 
-The home page shows two games, SKIDSTEER and Sunday Painters. The order they come out in is not decided, so they share the opening half and half, at the same size, and nothing on the page says which is first. After that each game has its own stretch: snow for SKIDSTEER (`#game`), warm studio paper for Sunday Painters (`#sunday-painters`).
+The home page shows two games, SKIDSTEER and Sunday Painters. The order they come out in is not decided, so they share the opening half and half, at the same size, and nothing on the page says which is first. On a phone the halves shrink to logo, line, dates and button, so both fit near the top. After that each game has its own complete stretch, starting with its logo: snow for SKIDSTEER (`#game`), warm studio paper for Sunday Painters (`#sunday-painters`).
 
 Colors:
 
@@ -36,10 +36,10 @@ Do not redraw the studio logo. The official files are in `assets/brand/`:
 
 SKIDSTEER pictures are WebP files in `assets/games/skidsteer/`:
 
-- `logo_skidsteer.webp`: game logo in its half of the opening
-- `town.webp`: town picture in the same half
+- `logo_skidsteer.webp`: game logo, in its half of the opening and at the start of its own stretch
+- `town.webp`: town picture at the start of the SKIDSTEER stretch
 - `blue_before.webp` / `blue_after.webp`: the drag-to-plow before and after slider, taken from the same camera (the stars are drawn by the page)
-- `job1` to `job5`, `machine`, `map`: the screenshot strip. Captions live in the `shots` list in the script at the end of `index.html`.
+- `job1` to `job5`, `machine`, `map`: the screenshot strip (`job1` is also in the opening). Captions live in the `shots` list in the script at the end of `index.html`.
 - `valley.webp`, `ch1`, `ch2`, `ch3`: the full game section (valley map and one picture per chapter)
 - `share.jpg` (1200x630): link preview for the news and demo pages
 
@@ -64,7 +64,7 @@ Pictures come from the game, versions 0.1 to 0.9.2, December 2026. Before using 
 
 Written by hand, two signs per game. Search the HTML files for `RELEASE`:
 
-- SKIDSTEER: "Free Demo: Early Q1 2027" and "Full game: Coming soon" (also on the news and demo pages)
+- SKIDSTEER: "Free Demo: Q1 2027" and "Full game: Coming soon" (also on the news and demo pages)
 - Sunday Painters: "Demo: Q1 2027" and "Full game: Coming soon". There is no download for it on the site yet.
 
 ## Fill in before launch

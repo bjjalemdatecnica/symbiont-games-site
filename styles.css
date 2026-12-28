@@ -57,7 +57,7 @@ nav ul a:hover{color:var(--teal)}
 .sk{background:linear-gradient(#4f71b0 0%,#7b86b4 34%,#b9a3a3 58%,#d9b291 100%);color:#fff}
 .sk p{text-shadow:0 1px 8px rgba(30,40,80,.45)}
 .sk h2 img{filter:drop-shadow(0 6px 14px rgba(17,24,32,.35))}
-.sk .pic{object-position:86% 75%}
+.sk .pic{object-position:50% 60%}
 .sp{background:#efe8da;color:var(--navy)}
 .sp .pic{object-position:100% 100%}
 #top{position:relative}
@@ -130,6 +130,14 @@ nav ul a:hover{color:var(--teal)}
 
 @media (min-width:761px) and (max-width:1100px){.half .dates{gap:8px;flex-wrap:nowrap}.half .dates li{padding:7px 11px 8px}.half .dates b{font-size:14px}.half .dates span{font-size:18px}.half .btn{padding:8px 14px;font-size:16px}.half .acts{gap:10px}}
 
+/* the SKIDSTEER stretch opens with the whole town */
+.sky{position:relative;overflow:hidden;isolation:isolate;border-radius:26px;background:linear-gradient(#4f71b0 0%,#7b86b4 34%,#b9a3a3 58%,#d9b291 100%);color:#fff;margin-bottom:clamp(36px,5vw,72px)}
+.sky .txt{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:center;padding:clamp(22px,3.4vw,48px) clamp(18px,3.6vw,52px) 0}
+.sky .txt img{filter:drop-shadow(0 6px 14px rgba(17,24,32,.35))}
+.sky p{font-size:19px;text-shadow:0 1px 8px rgba(30,40,80,.45);margin:0 0 18px}
+.town{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 75%;margin-top:clamp(-50px,-3vw,-10px);-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}
+#game{padding-top:clamp(20px,3vw,44px)}
+
 /* Sunday Painters: warm paper instead of snow */
 :root{--sun:light-dark(#f4ecdd,#1d1a1c);--sunline:light-dark(#dccfb8,#3a3436);--wood:#b98a5a}
 .edge{display:block;width:100%;height:clamp(32px,4.4vw,64px);margin-bottom:-1px}.edge path{fill:var(--sun)}
@@ -199,7 +207,7 @@ footer .bank{color:var(--yel);transform:scaleY(-1)}
 
 @media (max-width:760px){.chaps{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.links{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:760px){.two,.plow,.studio,.duo2{grid-template-columns:minmax(0,1fr)}.half h2{height:auto}.half h2 img{height:auto;width:min(420px,100%)}.half .pic{aspect-ratio:4/3}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.wall{justify-content:flex-start;gap:26px 22px}.film video{aspect-ratio:16/9}nav ul{margin-left:0;width:100%;justify-content:space-between}.half p,.open p{font-size:17px}}
+@media (max-width:760px){.two,.plow,.studio,.duo2,.sky .txt{grid-template-columns:minmax(0,1fr)}.half h2{height:auto}.half h2 img{height:auto;width:min(420px,100%)}.half .pic,.half .plat,.half .btn.w{display:none}.half .txt{padding-bottom:26px}.half.sp .txt{padding-bottom:58px}.sky p{font-size:17px}.town{aspect-ratio:4/3;object-position:88% 70%}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.wall{justify-content:flex-start;gap:26px 22px}.film video{aspect-ratio:16/9}nav ul{margin-left:0;width:100%;justify-content:space-between}.half p,.open p{font-size:17px}}
 @media (max-width:460px){.feats,.duo{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%;justify-content:center}nav .y,nav .xs{display:none}.wall{--u:min(2px,.52vw)}nav ul{gap:4px 8px}nav ul a{font-size:clamp(12.5px,3.8vw,15px);padding:10px 2px}.half .dates{width:100%;max-width:360px}.pot{align-items:flex-start}}
 
 /* hidden pages: /demo/, /news/, /demo/stats/ (not in the menu, shared by link only) */
