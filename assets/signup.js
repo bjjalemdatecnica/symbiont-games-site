@@ -18,7 +18,7 @@ const SIGNUP = {
   },
   mailerlite: { action: "" }
 };
-const CONSENT_TEXT = "Yes, send me news about SKIDSTEER and other Symbiont Games titles by email. You can unsubscribe at any time. Symbiont Games, Winnipeg, MB · contato@symbiontgames.ca";
+const CONSENT_TEXT = "Yes, send me news about SKIDSTEER and other Symbiont Games titles by email. You can unsubscribe at any time. Symbiont Games, Steinbach, MB · contato@symbiontgames.ca";
 
 document.querySelectorAll("form[data-signup]").forEach(form => {
   const email = form.querySelector("input[type=email]");
