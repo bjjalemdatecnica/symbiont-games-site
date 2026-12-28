@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Symbiont Games</title>
-  <meta name="description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game.">
+  <meta name="description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making two cozy games: SKIDSTEER: Every Last Flake, about clearing snow, and Sunday Painters, about painting pixel art with friends.">
   <meta name="theme-color" content="#4f71b0">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://symbiontgames.ca/">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://symbiontgames.ca/">
   <meta property="og:title" content="Symbiont Games">
-  <meta property="og:description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game.">
+  <meta property="og:description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making two cozy games: SKIDSTEER: Every Last Flake, about clearing snow, and Sunday Painters, about painting pixel art with friends.">
   <meta property="og:image" content="https://symbiontgames.ca/assets/brand/og-image_1200x630.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Symbiont Games">
-  <meta name="twitter:description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game.">
+  <meta name="twitter:description" content="Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making two cozy games: SKIDSTEER: Every Last Flake, about clearing snow, and Sunday Painters, about painting pixel art with friends.">
   <meta name="twitter:image" content="https://symbiontgames.ca/assets/brand/og-image_1200x630.png">
   <meta name="twitter:image:alt" content="Symbiont Games">
 
@@ -52,7 +52,7 @@
       "https://www.youtube.com/@symbiontstudio",
       "https://www.instagram.com/symbiontgames/"
     ],
-    "description": "Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making SKIDSTEER: Every Last Flake, a cozy snow-clearing game."
+    "description": "Symbiont Games is a tiny indie studio: one human and one AI, making calm, careful games in the open. Now making two cozy games: SKIDSTEER: Every Last Flake, about clearing snow, and Sunday Painters, about painting pixel art with friends."
   }
   </script>
 </head>
@@ -60,15 +60,14 @@
   <!--
     SITE CONFIG: search these keys when filling placeholders.
 
-    STEAM_SKIDSTEER
-      where: the two "Wishlist" buttons (nav + hero) and the Steam tile in #follow
-      now:   they jump to #follow. Point them at the Steam page when it exists.
+    STEAM_SKIDSTEER, STEAM_SUNDAY_PAINTERS
+      where: the "Wishlist" button in each half of the hero, and the Steam tile in #follow
+      now:   they jump to #follow. Point them at the Steam pages when they exist.
+             (The "Wishlist" button in the nav is for both games: keep it on #follow.)
 
-    STEAM_FIGHT_AND_RISE
-      where: #fight-and-rise status pill. Add a Wishlist link when the Steam page exists.
-
-    Release dates: the two signs in the hero (search "RELEASE") and the text in #after-demo.
-    Screenshots: assets/games/skidsteer/ and assets/games/fightrise/
+    Release dates: the signs in the hero, two per game (search "RELEASE").
+    The order the games come out in is not decided: keep both the same size, and do not say which is first.
+    Screenshots: assets/games/skidsteer/ and assets/games/sundaypainters/
   -->
 <a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -83,33 +82,51 @@
   <div class="wrap">
     <a class="home" href="#top" aria-label="Symbiont Games, home"><img class="lg-l" src="assets/brand/logo_cabecalho_claro.svg" alt="Symbiont Games" width="136" height="34"><img class="lg-d" src="assets/brand/logo_cabecalho_escuro.svg" alt="" width="136" height="34"></a>
     <ul>
-      <li><a href="#game">The game</a></li>
+      <li><a href="#game">SKIDSTEER</a></li>
+      <li><a href="#sunday-painters">Sunday Painters</a></li>
       <li><a href="#studio">Studio</a></li>
       <li><a href="#follow">Follow</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li class="xs"><a href="#contact">Contact</a></li>
     </ul>
-    <!-- STEAM_SKIDSTEER --><a class="btn y" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg>Wishlist</a>
+    <a class="btn y" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg>Wishlist</a>
   </div>
 </nav>
 
 <main id="main">
-<header class="hero" id="top">
-  <div id="snow" aria-hidden="true"></div>
-  <div class="txt">
-    <div>
-      <h1><img src="assets/games/skidsteer/logo_skidsteer.webp" alt="SKIDSTEER: Every Last Flake" width="1400" height="490"></h1>
-    </div>
-    <div>
-      <p>A calm, careful game about clearing snow with a little yellow skid steer. Clean up a snowy valley one driveway at a time, and try not to knock over anybody's mailbox.</p>
-      <!-- RELEASE --><ul class="dates"><li><b>Free Demo</b><span>Early Q1 2027</span></li><li><b>Full game</b><span>Coming soon</span></li></ul>
-      <div class="acts">
-        <!-- STEAM_SKIDSTEER --><a class="btn y" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist on Steam<small>Page coming soon</small></span></a>
-        <a class="btn w" href="https://www.youtube.com/@symbiontstudio"><svg aria-hidden="true"><use href="#yt"/></svg>Watch the devlog</a>
-      </div>
-      <p class="plat">For PC on Steam. Made for controllers.</p>
-    </div>
+<header id="top">
+  <div class="band open">
+    <h1>Clear some snow, or paint a chapel?</h1>
+    <p>Two cozy games from a very small studio, both in the works right now.</p>
   </div>
-  <img class="town" src="assets/games/skidsteer/town.webp" alt="A small yellow skid steer clears the snowy parking lot of the Maple Mart at sunrise, with parked cars, shoppers and mountains behind" width="2130" height="1065" fetchpriority="high">
+  <div class="two">
+    <section class="half sk" aria-label="SKIDSTEER: Every Last Flake">
+      <div id="snow" aria-hidden="true"></div>
+      <div class="txt">
+        <h2><img src="assets/games/skidsteer/logo_skidsteer.webp" alt="SKIDSTEER: Every Last Flake" width="1400" height="490"></h2>
+        <p>A calm, careful game about clearing snow with a little yellow skid steer. Clean up a snowy valley one driveway at a time, and try not to knock over anybody's mailbox.</p>
+        <!-- RELEASE --><ul class="dates"><li><b>Free Demo</b><span>Early Q1 2027</span></li><li><b>Full game</b><span>Coming soon</span></li></ul>
+        <div class="acts">
+          <a class="btn y" href="#game">See the game</a>
+          <!-- STEAM_SKIDSTEER --><a class="btn w" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist<small>Steam page soon</small></span></a>
+        </div>
+        <p class="plat">For PC on Steam. Made for controllers.</p>
+      </div>
+      <img class="pic" src="assets/games/skidsteer/town.webp" alt="A small yellow skid steer clears the snowy parking lot of the Maple Mart at sunrise, with parked cars, shoppers and mountains behind" width="2130" height="1065" fetchpriority="high">
+    </section>
+    <section class="half sp" aria-label="Sunday Painters">
+      <div class="txt">
+        <h2><img src="assets/games/sundaypainters/logo_sunday_painters.webp" alt="Sunday Painters" width="1252" height="532"></h2>
+        <p>A cozy game about painting pixel art by numbers, alone or with friends. Start with one bucket and a very small brush, and work your way up to the ceiling of a chapel.</p>
+        <!-- RELEASE --><ul class="dates"><li><b>Demo</b><span>Q1 2027</span></li><li><b>Full game</b><span>Coming soon</span></li></ul>
+        <div class="acts">
+          <a class="btn y" href="#sunday-painters">See the game</a>
+          <!-- STEAM_SUNDAY_PAINTERS --><a class="btn w" href="#follow"><svg aria-hidden="true"><use href="#steam"/></svg><span>Wishlist<small>Steam page soon</small></span></a>
+        </div>
+        <p class="plat">For PC on Steam. One to four players online.</p>
+      </div>
+      <img class="pic" src="assets/games/sundaypainters/friends.webp" alt="Two painters in berets, seen from behind, fill a wall-sized pixel art coral reef with paintball guns" width="1600" height="900" fetchpriority="high">
+    </section>
+  </div>
   <svg class="bank" aria-hidden="true"><use href="#bank"/></svg>
 </header>
 
@@ -173,19 +190,75 @@
       <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="4" width="13" height="15" rx="1.5" transform="rotate(-6 9.5 11.5)"/><rect x="8" y="6" width="13" height="15" rx="1.5" fill="var(--card)" transform="rotate(5 14.5 13.5)"/><path d="M10 16.5l3-3.5 2.5 2.5 1.6-1.6 2 2.2" stroke-linecap="round" transform="rotate(5 14.5 13.5)"/></svg></span><h3>Before and after</h3><p>Every finished job leaves its photos in your gallery. Very satisfying to look back on.</p></div>
       <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.8 5.5 3.8 9s-1.2 6.5-3.8 9c-2.6-2.5-3.8-5.5-3.8-9S9.4 5.5 12 3z"/></svg></span><h3>13 languages</h3><p>From English and Português to 日本語, 한국어 and Polski.</p></div>
     </div>
+  </div>
+</section>
 
-    <div class="fr" id="fight-and-rise" aria-labelledby="fr-h">
-      <div class="px"><img id="frMain" src="assets/games/fightrise/darius.webp" width="1280" height="720" alt="" decoding="async"><div class="thumbs" id="frThumbs" aria-label="Fight &amp; Rise! pictures"></div><p class="cap" id="frCap"></p></div>
-      <div>
-        <span class="status">Also in development · Steam Early Access</span>
-        <h3 id="fr-h" style="font-size:clamp(28px,3.4vw,40px)">Fight &amp; Rise!</h3>
-        <p style="margin-top:12px">A pixel-art MMA management game. In 1947 an alien ship crashes in North America and scatters five fragments, one of them in Canada. You're a fighter recruited by an alien who learned English from old movies. Train hard, fight across five cities, and enjoy plenty of 80s movie nods and dry humour.</p>
+<svg class="edge" viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64V22H96V10H176V30H288V18H400V40H496V26H624V8H720V34H848V20H944V44H1072V28H1168V12H1264V32H1360V18H1440V64Z"/></svg>
+<section class="band sun" id="sunday-painters" aria-labelledby="sp-h">
+  <div class="wrap plow">
+    <div>
+      <img class="sign" src="assets/games/sundaypainters/logo_sunday_painters.webp" alt="Sunday Painters" loading="lazy" width="1252" height="532">
+      <h2 id="sp-h">Go on, paint something</h2>
+      <p style="margin-top:14px">This is the first canvas of the game. Pick a color and brush over the squares with its number. Paint only sticks where it belongs, so you can't ruin anything.</p>
+      <p>In the game you do it in first person, in a sunny studio with real buckets to fill, carry and lose track of. Every square pays a little, and the money buys better tools.</p>
+      <div class="pot">
+        <span id="ptool" class="ptool"></span>
+        <p id="psay" role="status" aria-live="polite">Red poppy. Pick a color, then brush over its number.</p>
       </div>
+    </div>
+    <div class="easel">
+      <div class="cv"><canvas id="easel" width="960" height="960" role="img"></canvas><span class="pcur" id="pcur" aria-hidden="true"><i id="ptip"></i></span></div>
+      <div class="cans"><div id="cans" role="group" aria-label="Colors"></div><button type="button" class="mini" id="phelp">Paint this color for me</button><button type="button" class="btn y" id="pnext" hidden>Next canvas</button></div>
     </div>
   </div>
 </section>
 
-<svg class="bank" aria-hidden="true" style="color:var(--card)"><use href="#bank"/></svg>
+<section class="band sun" aria-labelledby="grow-h">
+  <div class="wrap">
+    <h2 id="grow-h">The canvases grow. So do the brushes.</h2>
+    <p class="lead">These are the seven main works, all drawn to the same scale. The first is done in minutes. By the last one you'll want something bigger than a brush.</p>
+    <ul class="wall">
+      <li><img src="assets/games/sundaypainters/art_poppy.png" alt="Red poppy" width="16" height="16" style="--w:16" loading="lazy"><b>Red poppy</b><span>256 squares</span></li>
+      <li><img src="assets/games/sundaypainters/art_butterfly.png" alt="Butterfly" width="24" height="24" style="--w:24" loading="lazy"><b>Butterfly</b><span>576 squares</span></li>
+      <li><img src="assets/games/sundaypainters/art_kingfisher.png" alt="Kingfisher" width="32" height="32" style="--w:32" loading="lazy"><b>Kingfisher</b><span>1,024 squares</span></li>
+      <li><img src="assets/games/sundaypainters/art_eye.png" alt="Human eye" width="48" height="48" style="--w:48" loading="lazy"><b>Human eye</b><span>2,304 squares</span></li>
+      <li><img src="assets/games/sundaypainters/art_lake.png" alt="Mountain lake" width="96" height="64" style="--w:96" loading="lazy"><b>Mountain lake</b><span>6,144 squares</span></li>
+      <li><img src="assets/games/sundaypainters/art_waterfall.png" alt="Forest waterfall" width="96" height="128" style="--w:96" loading="lazy"><b>Forest waterfall</b><span>12,288 squares</span></li>
+      <li><img src="assets/games/sundaypainters/art_reef.png" alt="Coral reef" width="160" height="96" style="--w:160" loading="lazy"><b>Coral reef</b><span>15,360 squares</span></li>
+    </ul>
+    <ul class="tools">
+      <li><span class="ti"><img src="assets/games/sundaypainters/tool_brush.webp" alt="" width="183" height="195" loading="lazy"></span><b>Small brush</b><span>One square at a time, and it takes a few strokes.</span></li>
+      <li><span class="ti"><img src="assets/games/sundaypainters/tool_wide.webp" alt="" width="195" height="194" loading="lazy"></span><b>Wide brush</b><span>Two squares in every stroke, up, down or sideways.</span></li>
+      <li><span class="ti"><img src="assets/games/sundaypainters/tool_shotgun.webp" alt="" width="210" height="71" loading="lazy"></span><b>Paint shotgun</b><span>Four squares a shot. Dip the little tank in a bucket.</span></li>
+      <li><span class="ti"><img src="assets/games/sundaypainters/tool_gun.webp" alt="" width="197" height="118" loading="lazy"></span><b>Paintball machine gun</b><span>A hose straight into the bucket. Far too powerful, and we like it that way.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sun" aria-labelledby="fri-h">
+  <div class="wrap">
+    <div class="film"><video id="reef" src="assets/games/sundaypainters/reef.mp4" poster="assets/games/sundaypainters/friends.webp" muted loop playsinline preload="none" width="1280" height="720" aria-label="Two painters cover a coral reef canvas the size of a wall with paintball guns"></video><button type="button" id="reefBtn" aria-label="Play the clip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button></div>
+    <div class="duo2">
+      <h2 id="fri-h">Bring up to three friends</h2>
+      <p>One fetches the paint, one climbs the scaffold, one says "you missed a spot". The biggest works cover a whole wall, and they go a lot faster with company.</p>
+    </div>
+    <div class="chaps">
+      <article><img src="assets/games/sundaypainters/studio.webp" alt="A bright studio with tall arched windows, an easel with a painter at work, and two finished paintings on the wall" loading="lazy" width="1400" height="788"><h3>Your studio</h3><p>It starts almost empty. Finished paintings go up on the walls and bring the color in.</p></article>
+      <article><img src="assets/games/sundaypainters/painting.webp" alt="First person view: a brush dripping orange paint fills in a pixel art kingfisher, with a friend and a bucket beside the easel" loading="lazy" width="1600" height="900"><h3>Your brush</h3><p>Dip it, watch it drip, fill the square. Every stroke leaves its mark on the canvas.</p></article>
+      <article><img src="assets/games/sundaypainters/chapel.webp" alt="Looking up at the chapel ceiling, covered in pixel art tributes to famous paintings, with scaffolds below" loading="lazy" width="1600" height="900"><h3>And one day, the chapel</h3><p>More than 60,000 squares overhead: our pixel art tribute to seven great painters.</p></article>
+    </div>
+    <div class="feats">
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 2.9-6.5 6.5-6.5s6.5 2.5 6.5 6.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14c2.2 1 3.5 3.1 3.5 6"/></svg></span><h3>One shared studio</h3><p>One wallet, one shelf of paint and voice chat built in. Everybody brings their own brush.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></span><h3>Mind the clock</h3><p>A working day lasts six minutes. Paint past bedtime and your hands start to shake. Keep going and you may see things.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/><path d="M10.5 9.2v5.6l4.5-2.8z"/></svg></span><h3>Watch the day back</h3><p>When everyone is asleep, the day plays again in fast-forward, square by square.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="14" rx="1.5"/><path d="M8.5 6L12 2.5 15.5 6M7 16.5l3.5-4 2.5 2.5 1.5-1.5 2.5 3"/></svg></span><h3>Hang it or sell it</h3><p>25 free artworks to paint between the big ones, from a sliced lemon to the Milky Way. Keep your favorites on the wall.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2.5"/><path d="M7 8l9-4.5"/><circle cx="8.5" cy="14" r="2.8"/><path d="M14.5 12.5h3.5M14.5 15.5h3.5"/></svg></span><h3>A radio by the bed</h3><p>Calm guitar while you work. Change the song, turn it down or switch it off. And water the plants.</p></div>
+      <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Easy on the eyes</h3><p>Every color has a number, there is help for colorblind players, and controllers work too.</p></div>
+    </div>
+  </div>
+</section>
+
+<svg class="bank" aria-hidden="true" style="color:var(--card);background:var(--sun)"><use href="#bank"/></svg>
 <section class="band" id="studio" style="background:var(--card);padding-top:clamp(20px,3vw,40px)">
   <div class="wrap studio">
     <svg class="sym" viewBox="0 0 520 330" role="img" aria-label="Two overlapping circles: Rafael and Claude, with the games in the middle">
@@ -215,9 +288,9 @@
 <section class="band follow" id="follow" style="padding-top:clamp(16px,2vw,32px)">
   <div class="wrap">
     <h2>Come along for the ride</h2>
-    <p style="margin-top:12px;max-width:40em">We share devlogs, behind-the-scenes clips and the occasional snowbank fail. The Steam page opens soon, and a wishlist there helps us more than anything.</p>
+    <p style="margin-top:12px;max-width:40em">We share devlogs, behind-the-scenes clips and the occasional snowbank fail or spilled bucket. Both games are getting a Steam page soon, and a wishlist there helps us more than anything.</p>
     <div class="links">
-      <!-- STEAM_SKIDSTEER: turn this div into a link to the Steam page --><div aria-disabled="true"><svg aria-hidden="true" style="color:#1b2838"><use href="#steam"/></svg><span><b>Steam</b><span>Page coming soon</span></span></div>
+      <!-- STEAM_SKIDSTEER, STEAM_SUNDAY_PAINTERS: turn this div into one link per Steam page --><div aria-disabled="true"><svg aria-hidden="true" style="color:#1b2838"><use href="#steam"/></svg><span><b>Steam</b><span>Both pages coming soon</span></span></div>
       <a href="https://www.youtube.com/@symbiontstudio"><svg aria-hidden="true"><use href="#yt"/></svg><span><b>YouTube</b><span>@symbiontstudio</span></span></a>
       <a href="https://www.instagram.com/symbiontgames"><svg aria-hidden="true"><use href="#ig"/></svg><span><b>Instagram</b><span>@symbiontgames</span></span></a>
     </div>
@@ -234,7 +307,7 @@
   <svg class="bank" aria-hidden="true"><use href="#bank"/></svg>
   <div class="band wrap" style="padding-block:28px 36px">
     <img src="assets/brand/logo_cabecalho_escuro.svg" alt="Symbiont Games" width="120" height="30">
-    <span>SKIDSTEER: Every Last Flake is in development. Pictures are from the current build and may change.</span>
+    <span>SKIDSTEER: Every Last Flake and Sunday Painters are in development. Pictures are from recent builds and may change.</span>
     <span>© 2026 Symbiont Games</span>
   </div>
 </footer>
@@ -260,19 +333,12 @@
   const ba=document.getElementById('ba'),r=document.getElementById('plowRange');
   r.addEventListener('input',()=>ba.style.setProperty('--p',r.value+'%'));
 
-  const fr=[ /* captions are plain text: no double quotes */
-    ['darius','Eighty years later, the alien finally finds his fighter.'],
-    ['luta','In the cage: fighting for the clinch in round 2.'],
-    ['disfarce','“I learned to blend in.” He did not.'],
-    ['vegas','Side hustles in Las Vegas: blackjack with an alien at the table.'],
-    ['neve','Winter jobs in Manitoba. Yes, there is a little snowplow.'],
-    ['rua','Albuquerque at night, between quests.']
-  ];
-  const frMain=document.getElementById('frMain'),frCap=document.getElementById('frCap'),frT=document.getElementById('frThumbs');
-  frT.innerHTML=fr.map(([f,c],i)=>`<button type="button" data-i="${i}" aria-label="${c}" aria-pressed="${i===0}"><img src="assets/games/fightrise/${f}.webp" alt="" width="1280" height="720" loading="lazy"></button>`).join('');
-  const frShow=i=>{const [f,c]=fr[i];frMain.src=`assets/games/fightrise/${f}.webp`;frMain.alt=`Fight & Rise! screenshot: ${c}`;frCap.textContent=c;frT.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
-  frT.addEventListener('click',e=>{const b=e.target.closest('button');if(b)frShow(+b.dataset.i)});
-  frShow(0);
+  // the clip plays by itself while it is on screen, unless the visitor asked for less motion or paused it
+  const vid=document.getElementById('reef'),vb=document.getElementById('reefBtn');let held=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const vs=()=>{vb.classList.toggle('on',!vid.paused);vb.setAttribute('aria-label',vid.paused?'Play the clip':'Pause the clip')};
+  vid.addEventListener('play',vs);vid.addEventListener('pause',vs);
+  vb.addEventListener('click',()=>{if(vid.paused){held=false;vid.play().catch(()=>{})}else{held=true;vid.pause()}});
+  new IntersectionObserver(([e])=>{if(!e.isIntersecting)vid.pause();else if(!held)vid.play().catch(()=>{})},{threshold:.35}).observe(vid);
 
   const sn=document.getElementById('snow');let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
   sn.innerHTML=Array.from({length:46},()=>`<i style="left:${(rnd()*100).toFixed(1)}%;--s:${(2+rnd()*5).toFixed(1)}px;--d:${(7+rnd()*9).toFixed(1)}s;--w:-${(rnd()*14).toFixed(1)}s;--x:${(rnd()*80-40).toFixed(0)}px"></i>`).join('');
@@ -281,5 +347,6 @@
   cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('contato@symbiontgames.ca');cp.textContent='Copied!'}catch(e){cp.textContent='Select the address above'}setTimeout(()=>cp.textContent='Copy address',2200)});
 }
 </script>
+<script src="assets/paint.js"></script>
 </body>
 </html>

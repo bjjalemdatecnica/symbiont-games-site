@@ -1,9 +1,11 @@
 /* VOICE  occasion: a cozy indie studio's home, warm and a little playful, never corporate
-   IDEA   a snowy morning in the game's own town: the site is plowed as you go, snowbanks between sections
+   IDEA   a snowy morning in the SKIDSTEER town, plowed as you go, then the Sunday Painters studio, painted as you go
    PICTURE golden-morning panorama of the town under the logo, then a drag-to-plow before/after driveway
    COLOUR snow white ground, brand navy ink, skid-steer yellow as the one accent, brand teal for links; night = navy snow
    TYPE   Lilita One (the game logo's face) for titles + Nunito for text
-   LAYOUT laptop: sky band with logo and buttons over the full-bleed town; phone: stacked, picture inside first screen */
+   LAYOUT the two games share the opening half and half, then each has its own stretch of the page:
+          snow for SKIDSTEER, warm studio paper, wood frames and pixel art for Sunday Painters.
+          Neither game is "the first": keep them the same size until the release order is decided */
 :root{color-scheme:light dark;--bg:light-dark(#f6f9fc,#0e1622);--card:light-dark(#ffffff,#16212f);--ink:light-dark(#111820,#e9eef5);--soft:light-dark(#4a5667,#a9b6c6);--line:light-dark(#dbe4ee,#263446);--teal:light-dark(#2b8c83,#5fbdb4);--yel:#f7bf22;--yel2:#e0a50c;--navy:#111820;--snow:light-dark(#ffffff,#1a2636)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -39,21 +41,33 @@ nav ul a:hover{color:var(--teal)}
 .w{background:#fff;color:var(--navy);box-shadow:0 4px 0 #c9d4e2}
 .btn small{display:block;font-weight:700;font-size:13px;opacity:.75}
 
-/* hero */
-.hero{position:relative;background:linear-gradient(#4f71b0 0%,#7b86b4 34%,#b9a3a3 62%,#d9b291 100%);color:#fff;overflow:hidden;isolation:isolate}
-.hero .txt{position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px 48px;align-items:end}
-.hero h1{margin:0}
-.hero h1 img{width:min(560px,100%);height:auto;filter:drop-shadow(0 6px 14px rgba(17,24,32,.35))}
-.hero p{font-size:19px;max-width:34em;text-shadow:0 1px 8px rgba(30,40,80,.45);margin:0 0 16px}
+/* opening: one question, then the two games side by side, same size */
+.open{padding-block:clamp(18px,1.8vw,26px) clamp(16px,1.6vw,22px);text-align:center}
+.open h1{font-size:clamp(34px,3.8vw,50px)}
+.open p{font-size:18px;color:var(--soft);margin:6px 0 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.half{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+.half .txt{position:relative;z-index:3;padding:clamp(22px,2vw,30px) clamp(16px,4vw,64px) 0;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.half h2{height:clamp(110px,10.5vw,156px);display:flex;align-items:center;margin-bottom:12px}
+.half h2 img{height:100%;width:auto;max-width:100%;object-fit:contain;object-position:0 50%}
+.half p{font-size:17px;line-height:1.5;max-width:38em;margin:0 0 14px}
+.half .dates{margin-bottom:14px}
+.half .plat{font-size:16px;font-weight:700;margin:12px 0 0}
+.half .pic{width:100%;aspect-ratio:16/10;max-height:520px;object-fit:cover;margin-top:-6px;-webkit-mask-image:linear-gradient(transparent,#000 16%);mask-image:linear-gradient(transparent,#000 16%)}
+.sk{background:linear-gradient(#4f71b0 0%,#7b86b4 34%,#b9a3a3 58%,#d9b291 100%);color:#fff}
+.sk p{text-shadow:0 1px 8px rgba(30,40,80,.45)}
+.sk h2 img{filter:drop-shadow(0 6px 14px rgba(17,24,32,.35))}
+.sk .pic{object-position:86% 75%}
+.sp{background:#efe8da;color:var(--navy)}
+.sp .pic{object-position:100% 100%}
+#top{position:relative}
+#top>.bank{position:absolute;bottom:-1px;left:0;z-index:3}
 .dates{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px;padding:0;list-style:none}
 .dates li{background:var(--navy);border:3px solid var(--yel);border-radius:14px;padding:9px 18px 10px;color:#fff}
 .dates b{display:block;font:400 17px/1.2 "Lilita One",sans-serif;color:var(--yel)}
 .dates span{display:block;font:400 25px/1.1 "Lilita One",sans-serif;white-space:nowrap}
-.hero .plat{font-size:16px;font-weight:700;margin:14px 0 0}
 .acts{display:flex;flex-wrap:wrap;gap:14px}
-.town{position:relative;z-index:1;margin-top:clamp(-40px,-3vw,-10px);width:100%;aspect-ratio:2/1;max-height:760px;object-fit:cover;object-position:50% 75%;-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}
 .bank{display:block;width:100%;height:clamp(36px,5vw,70px);margin-top:-1px;color:var(--bg)}
-.hero .bank{position:absolute;bottom:-1px;left:0;z-index:3}
 #snow{position:absolute;inset:0;z-index:2;pointer-events:none}
 #snow i{position:absolute;top:-10px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.85;animation:fall var(--d) linear var(--w) infinite}
 @keyframes fall{to{transform:translate(var(--x),110vh)}}
@@ -114,9 +128,48 @@ nav ul a:hover{color:var(--teal)}
 .feat h3{font-size:22px;margin-bottom:6px}
 .feat p{color:var(--soft);font-size:16px;margin:0}
 
-/* other game */
-.fr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,36px);margin-top:28px}
-.status{display:inline-block;background:color-mix(in srgb,var(--teal) 16%,transparent);color:var(--teal);font-weight:800;font-size:15px;padding:4px 12px;border-radius:12px;margin-bottom:12px}
+@media (min-width:761px) and (max-width:1100px){.half .dates{gap:8px;flex-wrap:nowrap}.half .dates li{padding:7px 11px 8px}.half .dates b{font-size:14px}.half .dates span{font-size:18px}.half .btn{padding:8px 14px;font-size:16px}.half .acts{gap:10px}}
+
+/* Sunday Painters: warm paper instead of snow */
+:root{--sun:light-dark(#f4ecdd,#1d1a1c);--sunline:light-dark(#dccfb8,#3a3436);--wood:#b98a5a}
+.edge{display:block;width:100%;height:clamp(32px,4.4vw,64px);margin-bottom:-1px}.edge path{fill:var(--sun)}
+.sun{background:var(--sun);--card:light-dark(#fffaf0,#29252a);--line:var(--sunline);--bg:var(--sun);--soft:light-dark(#5d5348,#bdb2a8)}
+.sun+.sun{padding-top:0}
+.sign{width:min(400px,100%);margin:0 0 26px -4px}
+.pot{display:flex;align-items:center;gap:16px;margin-top:22px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.pot p{margin:0;font-weight:700}
+.ptool{flex:none;width:112px;text-align:center;font-weight:800;font-size:14px;line-height:1.2;color:var(--soft)}
+.ptool img{height:56px;width:auto;max-width:100%;object-fit:contain;margin:0 auto 6px}
+.cv{position:relative;border:14px solid var(--wood);border-radius:6px;box-shadow:0 0 0 3px #281c2c,inset 0 0 0 3px #281c2c,0 22px 40px -22px rgba(40,28,44,.6);max-width:600px;margin:3px auto 0}
+.cv canvas{display:block;width:100%;aspect-ratio:1;touch-action:none;cursor:crosshair;background:#f3eee2}
+.pcur{position:absolute;left:0;top:0;width:96px;height:102px;pointer-events:none;display:none;background:url(assets/games/sundaypainters/cursor_brush.webp) 0 0/100% 100%}
+.pcur i{position:absolute;inset:0;background:#c42628;background-blend-mode:multiply;-webkit-mask:url(assets/games/sundaypainters/cursor_tip.webp) 0 0/100% 100%;mask:url(assets/games/sundaypainters/cursor_tip.webp) 0 0/100% 100%}
+@media (hover:hover) and (pointer:fine){.cv{overflow:hidden}.cv:hover .pcur{display:block}.cv canvas{cursor:none}}
+.cans{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;max-width:634px;margin:26px auto 0}
+#cans{display:flex;flex-wrap:wrap;gap:8px}
+#cans button{width:48px;height:48px;border-radius:12px;border:3px solid #281c2c;background:var(--c);font:800 19px Nunito,sans-serif;cursor:pointer;transition:transform .12s}
+#cans button[aria-pressed=true]{transform:translateY(-6px);box-shadow:0 0 0 3px #fff,0 0 0 6px #281c2c}
+#cans button.ok{opacity:.55;cursor:default}
+.mini{min-height:44px;border-radius:12px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:800 15px Nunito,sans-serif;padding:8px 16px;cursor:pointer}
+[hidden]{display:none!important}
+/* every work at the same scale: --u is the size of one painted square */
+.wall{--u:2px;list-style:none;margin:34px 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px 14px}
+.wall li{font-size:14px;line-height:1.3;width:min-content;min-width:86px}
+.wall img{width:calc(var(--w)*var(--u) + 12px);max-width:none;height:auto;border:6px solid var(--wood);outline:2px solid #281c2c;image-rendering:pixelated;margin-bottom:12px;box-shadow:0 12px 18px -12px rgba(40,28,44,.7)}
+.wall b{display:block}.wall span{color:var(--soft);white-space:nowrap}
+.tools{list-style:none;margin:44px 0 0;padding:26px 0 0;border-top:6px solid var(--wood);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.ti{height:104px;display:flex;align-items:center;margin-bottom:12px}
+.ti img{max-height:104px;width:auto}
+.tools b{display:block;font:400 21px/1.15 "Lilita One",sans-serif;margin-bottom:4px}
+.tools li>span:last-child{color:var(--soft);font-size:16px}
+.film{position:relative;border-radius:18px;overflow:hidden;background:#281c2c}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.film button{position:absolute;right:16px;bottom:16px;width:52px;height:52px;border-radius:14px;border:0;background:rgba(17,24,32,.75);color:#fff;cursor:pointer;display:grid;place-items:center}
+.film button svg{width:28px;height:28px}
+.film button.on svg path{d:path("M6 5h4v14h-4zM14 5h4v14h-4z")}
+.duo2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px 48px;align-items:center;margin-top:26px}
+.duo2 p{margin:0;font-size:18px}
+.sun .chaps{margin-top:40px}.sun .feats{margin-top:44px}
 
 /* studio */
 .studio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
@@ -146,17 +199,8 @@ footer .bank{color:var(--yel);transform:scaleY(-1)}
 
 @media (max-width:760px){.chaps{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.links{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:760px){.hero .txt,.plow,.fr,.studio{grid-template-columns:minmax(0,1fr)}.town{aspect-ratio:4/3;object-position:88% 70%}nav ul{margin-left:0;width:100%;justify-content:space-between}.hero p{font-size:17px}}
-@media (max-width:460px){.feats,.duo{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%;justify-content:center}nav .y{display:none}}
-
-/* Fight & Rise! pictures (pixel art: keep pixels sharp when scaled) */
-.px img{width:100%;border-radius:14px;image-rendering:pixelated;background:#1d1426}
-.thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:10px}
-.thumbs button{padding:0;border:3px solid transparent;border-radius:10px;background:none;cursor:pointer;min-height:44px;overflow:hidden}
-.thumbs button img{border-radius:6px;aspect-ratio:16/9;object-fit:cover}
-.thumbs button[aria-pressed=true]{border-color:var(--yel)}
-.thumbs button:hover{border-color:color-mix(in srgb,var(--yel) 55%,transparent)}
-@media (max-width:460px){.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.two,.plow,.studio,.duo2{grid-template-columns:minmax(0,1fr)}.half h2{height:auto}.half h2 img{height:auto;width:min(420px,100%)}.half .pic{aspect-ratio:4/3}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.wall{justify-content:flex-start;gap:26px 22px}.film video{aspect-ratio:16/9}nav ul{margin-left:0;width:100%;justify-content:space-between}.half p,.open p{font-size:17px}}
+@media (max-width:460px){.feats,.duo{grid-template-columns:minmax(0,1fr)}.acts .btn{width:100%;justify-content:center}nav .y,nav .xs{display:none}.wall{--u:min(2px,.52vw)}nav ul{gap:4px 8px}nav ul a{font-size:clamp(12.5px,3.8vw,15px);padding:10px 2px}.half .dates{width:100%;max-width:360px}.pot{align-items:flex-start}}
 
 /* hidden pages: /demo/, /news/, /demo/stats/ (not in the menu, shared by link only) */
 .page-hero{position:relative;background:linear-gradient(#4f71b0 0%,#7b86b4 40%,#b9a3a3 75%,#d9b291 100%);color:#fff;overflow:hidden;isolation:isolate}
