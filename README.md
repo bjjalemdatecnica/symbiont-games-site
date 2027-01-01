@@ -56,6 +56,8 @@ The canvas visitors can paint is `assets/paint.js`.
 
 The Sunday Painters part is short on purpose until its Steam page exists. Do not add pictures or details of the game before that. This repository is public: that goes for files and comments too.
 
+`share.jpg` is the link preview of the preview page.
+
 `assets/email/` holds the pictures of the welcome email. Do not delete or rename them.
 
 ## Release dates
@@ -63,7 +65,13 @@ The Sunday Painters part is short on purpose until its Steam page exists. Do not
 Written by hand, two signs per game. Search the HTML files for `RELEASE`:
 
 - SKIDSTEER: "Free Demo: Q1 2027" and "Full game: Coming soon" (also on the news and demo pages)
-- Sunday Painters: "Demo: Q1 2027" and "Full game: Coming soon". There is no download for it on the site yet.
+- Sunday Painters: "Demo: Q1 2027" and "Full game: Coming soon". There is no download for it on the home page yet.
+
+## Preview links
+
+Pages under `preview/` are not in the menu or the sitemap, and ask search engines not to list them. Each one downloads the zip of its own GitHub Release, so each link has its own download count, shown at `/preview/stats/` (`assets/preview.js`).
+
+Tag those releases `preview-N`, never `demo-`, and do not mark them as latest: `/demo/` offers the newest `demo-` release.
 
 ## Fill in before launch
 
